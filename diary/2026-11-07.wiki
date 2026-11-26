@@ -1,0 +1,255 @@
+= Journal 2026-11-07 =
+
+== Consistent Color Scheme for Windows, WSL and Applications ==
+:vim:neovim:WindowsTerminal:dircolors:LS_COLORS:tinty:psreadline:delta:taskwarrior:bat:less:claude-code:ConPTY:
+
+Follow-up to [[diary:2026-10-03|2026-10-03 Consistent Color Scheme]]:
+one [[https://github.com/tinted-theming/tinty|tinty]] scheme drives
+Windows Terminal, `zsh`, `pwsh`, `dircolors`, PSReadLine, `delta`,
+Taskwarrior and Claude Code from WSL.
+
+=== Default Configuration ===
+
+- Start with stock `tinted-shell` in [[https://github.com/jfishe/dotfiles|jfishe/dotfiles]].
+- Set the default ring
+  to `tinted8-solarized8-dark` and `tinted8-solarized8-light`.
+- `zshrc` integration:
+  - Remove `zsh-dircolors-solarized` submodule.
+    `_tinty_dircolors` processes `~/.dircolors` and
+    sets completion `list-colors`.
+    A `tinty()` wrapper re-runs it after `apply`, `cycle` or `init`.
+  - Shell start sources the applied tinted-shell script,
+    `~/.local/share/tinted-theming/tinty/tinted-shell-scripts-file.sh`,
+    instead of running `tinty init`.
+    `init` re-renders the extras schemes and
+    re-runs every hook (~0.45 s).
+    `tinty apply` rebuilds the script.
+  - Vim/Neovim `:terminal` answers tinted-shell's OSC 10/11 queries,
+    which echo as garbage.
+    Skip sourcing it when `$VIM_TERMINAL` or `$NVIM` is set.
+  - `less` status line and search matches use reverse video,
+    so they stay readable on any scheme.
+    Dropped the oh-my-zsh `colorize` plugin.
+
+{{{zsh
+less_termcap[so]=$'\e[7m'   # standout on:  SGR 7, reverse video
+less_termcap[se]=$'\e[27m'  # standout off: SGR 27, reverse off only
+}}}
+
+- `~/.config/bat/config` sets `--theme="ansi"`,
+  so `bat` uses the terminal palette,
+  like delta's `syntax-theme = ansi`.
+
+=== Schemes: tinted-colortemplate ===
+
+- [[https://github.com/jfishe/tinted-colortemplate|jfishe/tinted-colortemplate]]
+  `colortemplate2tinty` converts
+  [[https://codeberg.org/lifepillar/vim-colortemplate|vim-colortemplate]]
+  sources into tinted8, base24 and base16 schemes,
+  so everything else matches the hand-tuned Vim color scheme.
+- First source: `vim-solarized8`.
+  Variants `solarized8`, `-flat`, `-high`, `-low`, each in dark and light.
+- Names are `<system>-<variant>-<background>`,
+  e.g. `tinted8-solarized8-dark`.
+- Published as a `[[schemes.extras]]` repository.
+  This needs tinty 0.35.0 or later.
+  Older tinty needs symlinks into
+  `$(tinty config --data-dir-path)/custom-schemes/<system>`.
+- Included:
+  - `vim-wwdc16-theme`
+  - `vim-wwdc17-theme`
+  - `vim-gruvbox8`
+  - `vim-solarized8`
+
+{{{toml
+[[schemes.extras]]
+name = "tinted-colortemplate"
+path = "https://github.com/jfishe/tinted-colortemplate"
+}}}
+
+=== Themes: Remote tinty Templates ===
+
+Each repo became a remote tinty `[[items]]` template.
+All support base16, base24 and tinted8.
+
+| Repo                    | Output                                                  | Hook              |
+|-------------------------|---------------------------------------------------------|-------------------|
+| tinted-dircolors        | `~/.dircolors`, `$USERPROFILE/.dircolors`               | `cp`              |
+| tinted-psreadline       | `$USERPROFILE/.config/tinted-theming/Profile.Tinty.ps1` | `cp`              |
+| tinted-windows-terminal | Windows Terminal `settings.json`                        | `apply-scheme.py` |
+| tinted-delta            | `~/.config/delta/tinty.gitconfig` (both OSes)           | `apply-delta.py`  |
+| tinted-taskwarrior      | tinty `tinted-taskwarrior-taskwarrior-file.theme`       | `quantize.py`     |
+| tinted-claude-code      | `~/.claude/themes/tinty.json` (both OSes)               | `node`            |
+
+- [[https://github.com/jfishe/tinted-dircolors|jfishe/tinted-dircolors]]
+- [[https://github.com/jfishe/tinted-psreadline|jfishe/tinted-psreadline]]
+  - One fixed path shared by PowerShell Core `pwsh` and
+    Windows PowerShell `powershell` 5.1.
+  - Tokens drawn in the default foreground keep `\e[39m`, so they follow the
+    Windows Terminal scheme.
+
+    | Sequence         | Meaning                                       |
+    |------------------|-----------------------------------------------|
+    | `\e[38;2;R;G;Bm` | foreground set to an exact 24-bit RGB color   |
+    | `\e[39m`         | default foreground color                      |
+    | `\e[49m`         | default background color                      |
+    | `\e[7m`          | reverse video (`ListPredictionSelected`)      |
+    | `\e[27m`         | reverse video off, other attributes kept      |
+    | `\e[0m`          | reset all attributes                          |
+
+- [[https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#text-formatting|Microsoft Console Virtual Terminal Sequences: Text Formatting]]
+  is the official list of sequences `conhost` supports;
+  anything missing is a candidate for being mangled.
+- [[https://invisible-island.net/xterm/ctlseqs/ctlseqs.html|XTerm Control Sequences]]
+  (search "Character Attributes (SGR)").
+- The ITU [[https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-T.416-199303-I!!PDF-E&type=items|T.416 Information technology - Open Document Architecture (ODA) and interchange format: Character content architectures]],
+  uses colon ":" as the separator character instead.
+  According to
+  [[https://github.com/microsoft/terminal/issues/17426|WT Issue #17426]]
+  Windows Terminal has mixed behavior with various escape codes.
+
+SGR:: [[https://en.wikipedia.org/wiki/ANSI_escape_code#SGR|Select Graphic Rendition]]
+:: ANSI escape sequences of the form `ESC[<params>m` that control text styling—such as colors, bold, italic, underline, and more—using numeric parameters like 0 (reset), 1 (bold), 31 (red), and `38;2;r;g;b` (24‑bit color).
+
+- [[https://github.com/jfishe/tinted-windows-terminal|jfishe/tinted-windows-terminal]]
+  - finds `settings.json` through `$USERPROFILE`.
+- [[https://github.com/jfishe/tinted-delta|jfishe/tinted-delta]]
+  - Sets `dark`/`light` from the scheme variant, so delta does not guess.
+  - `syntax-theme = ansi`. The `base16` theme draws plain text in ANSI 7,
+    which is unreadable on light tinted8 schemes.
+  - `true-color = always`, because `COLORTERM` is often unset in WSL.
+  - Added/removed lines blend the scheme background 20% (line) and 40%
+    (changed words) toward green/red. The blend backs off to keep the
+    foreground readable and changed words distinct.
+- [[https://github.com/jfishe/tinted-taskwarrior|jfishe/tinted-taskwarrior]]
+  - Each built file is an `include`-able taskrc color theme.
+  - Taskwarrior accepts at most 256 colors. `quantize.py` maps each
+    `hex:RRGGBB` token to the nearest (CIEDE2000) xterm-256 cube or gray entry,
+    skipping 16-21, which tinted-shell redefines.
+  - As the hook it quantizes themes tinty renders at apply time
+    (extras and generated schemes).
+  - Use it from a taskrc. A missing include file is fatal,
+    so apply a scheme first:
+    `include ~/.local/share/tinted-theming/tinty/tinted-taskwarrior-taskwarrior-file.theme`
+  - `install.sh` adds `python3-six`, which taskwiki requires.
+- [[https://github.com/tinted-theming/tinted-claude-code|tinted-theming/tinted-claude-code]]
+  (upstream)
+  - Each theme is a `node` script that prints the Claude Code theme JSON.
+  - The hook writes it to a `mktemp` file, then copies it to
+    `.claude/themes/tinty.json` under `$HOME` and `$USERPROFILE`.
+  - `~/.config/tinted-theming/tinty/claude-selection.mjs`
+    cleans up the theme before the hook installs it,
+    because themes do not support `selectionFg`.
+    If the selection contrast is below 3:1,
+    it blends the accent blue into the background `selectionBg`
+    to make a new selection color.
+    If a scheme's selection is already readable,
+    the script leaves it alone.
+
+=== Integration with dotfiles and chezmoi ===
+
+- WSL, [[https://github.com/jfishe/dotfiles|jfishe/dotfiles]].
+  Add `~/.dotfiles/config/tinted-theming/tinty/config.toml`.
+  In plain Linux `$USERPROFILE` is unset, so the Windows copy is skipped.
+
+{{{toml
+[[items]]
+name = "tinted-dircolors"
+path = "https://github.com/jfishe/tinted-dircolors"
+themes-dir = "dircolors"
+hook = "for d in \"$HOME\" ${USERPROFILE:+\"$USERPROFILE\"}; do cp -f %f \"$d/.dircolors\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-psreadline"
+path = "https://github.com/jfishe/tinted-psreadline"
+themes-dir = "psreadline"
+hook = "for d in ${USERPROFILE:+\"$USERPROFILE/.config/tinted-theming\"}; do mkdir -p \"$d\" && cp -f %f \"$d/Profile.Tinty.ps1\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-delta"
+path = "https://github.com/jfishe/tinted-delta"
+themes-dir = "delta"
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-delta/apply-delta.py %f ~/.config/delta/tinty.gitconfig ${USERPROFILE:+\"$USERPROFILE/.config/delta/tinty.gitconfig\"}"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-taskwarrior"
+path = "https://github.com/jfishe/tinted-taskwarrior"
+themes-dir = "taskwarrior"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-taskwarrior/quantize.py %f"
+
+[[items]]
+name = "tinted-claude-code"
+path = "https://github.com/tinted-theming/tinted-claude-code"
+themes-dir = "scripts"
+theme-file-extension = ".js"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = """
+  # Never use single quotes in this hook: the global shell setting wraps it in them.
+  tmpfile=$(mktemp -p "${TMPDIR:-/tmp}" --suffix .json) &&
+  node "$TINTY_THEME_FILE_PATH" > "$tmpfile" &&
+  for d in "$HOME" ${USERPROFILE:+"$USERPROFILE"}
+  do
+    mkdir -p "$d/.claude/themes" &&
+    cp -f "$tmpfile" "$d/.claude/themes/tinty.json"
+  done
+  rm -f "$tmpfile"
+  """
+}}}
+
+- Windows, [[https://github.com/jfishe/dotfiles-chezmoi|jfishe/dotfiles-chezmoi]]
+  commits a snapshot of the tinty output, so Windows profiles load without
+  tinty.
+- [[https://github.com/jfishe/WindowsPowerShell|jfishe/WindowsPowerShell]] and
+  [[https://github.com/jfishe/PowerShell|jfishe/PowerShell]] profiles,
+  `$global:__TintyFiles`, track the time stamps
+  of `Profile.Tinty.ps1` and `~\.dircolors`.
+  The prompt reloads them when they change,
+  so `tinty apply` in WSL recolors open PowerShell sessions.
+
+=== Data Flow ===
+
+`tinty apply $(tinty list | fzf)`
+
+{{{text
+  ├─ tinted-shell             → terminal palette (OSC), current shell
+  ├─ tinted-dircolors         → ~/.dircolors, %USERPROFILE%\.dircolors
+  │                               zsh: tinty() wrapper re-evals LS_COLORS
+  │                               pwsh: prompt reloads on timestamp change
+  ├─ tinted-psreadline        → %USERPROFILE%\.config\tinted-theming\Profile.Tinty.ps1
+  ├─ tinted-windows-terminal  → Windows Terminal settings.json
+  ├─ tinted-delta             → ~/.config/delta/tinty.gitconfig (WSL + Windows)
+  │                               git [include] in .gitconfig
+  ├─ tinted-taskwarrior       → tinted-taskwarrior-taskwarrior-file.theme
+  │                               quantize.py → xterm-256; taskrc include
+  └─ tinted-claude-code       → ~/.claude/themes/tinty.json (WSL + Windows)
+}}}
+
+=== Vim in Windows Terminal ===
+:vim:neovim:WindowsTerminal:ConPTY:
+
+[[https://github.com/jfishe/vimfiles|jfishe/vimfiles]]:
+
+- ConPTY (WSL in Windows Terminal) misparses the semicolon forms of the
+  underline color, `ESC[58;2;R;G;Bm` and `ESC[58;5;Nm`, as SGR 2 (faint) or
+  SGR 5 (blink) plus stray codes. Use the colon forms.
+- ConPTY can deliver the cursor-position reply to `t_u7` (`ESC[r;cR`) late,
+  and it leaks into the buffer. Clear `t_u7` when `$WT_SESSION` is set.
+  Fixing the semicolons seems to resolve `t_u7` too,
+  so the override may not be needed.
+
+{{{vim
+let &t_8u = "\e[58:2::%lu:%lu:%lum"
+let &t_AU = "\e[58:5:%dm"
+" if exists('$WT_SESSION')
+"   let &t_u7 = ''
+" endif
+}}}
+
+- `wwdc16`, `gruvbox8` and `solarized8` use `cterm=underline` for `Spell*`
+  (undercurl only in the GUI).
+  A `ColorScheme` `autocmd` sets `cterm=undercurl,bold`, keeping any italic,
+  reverse or standout, so terminal Vim draws the colored undercurl.

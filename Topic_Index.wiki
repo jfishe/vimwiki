@@ -27,6 +27,10 @@
 - [[diary/2023-11-11#Journal 2023-11-11#Vimwiki and CoC Keymap Conflict]]
 - [[diary/2024-12-09#Journal 2024-12-09#Evaluate Marksman Markdown Language Server Protocol]]
 
+=== ConPTY ===
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications#Vim in Windows Terminal]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
+
 === DataFrame ===
 - [[Python#Python Notes#Pandas DataFrames and Plotting]]
 
@@ -60,6 +64,7 @@
 
 === LS_COLORS ===
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === LaTeX ===
 - [[Python#Python Notes#LaTeX]]
@@ -168,6 +173,8 @@
 - [[diary/2023-10-29#Journal 2023-10-29#Git Windows Terminal Integration]]
 - [[diary/2024-11-27#Journal 2024-11-27#Windows Terminal Configuration]]
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications#Vim in Windows Terminal]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === Zettelkasten ===
 - [[diary/2023-09-16#Journal 2023-09-16#Zettelkasten Setup]]
@@ -215,6 +222,7 @@
 === bat ===
 - [[diary/2026-03-29#Journal 2026-03-29#FZF with PowerShell]]
 - [[diary/2026-06-13#Journal 2026-06-13#FZF with PowerShell]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === bbq ===
 - [[cooking#Cooking#Hot Sauce and BBQ Sauce#Mustard Based Carolina BBQ Sauce]]
@@ -315,6 +323,9 @@
 === citeproc ===
 - [[diary/2023-11-09#Journal 2023-11-09#Bibliography Setup]]
 
+=== claude-code ===
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
+
 === cobib ===
 - [[diary/2024-12-15#Journal 2024-12-15#coBib - the Console Bibliography]]
 
@@ -380,11 +391,15 @@
 === ctan ===
 - [[diary/2024-12-15#Journal 2024-12-15#coBib - the Console Bibliography]]
 
+=== delta ===
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
+
 === desktop ===
 - [[diary/2023-11-09#Journal 2023-11-09#Windows Desktop Background]]
 
 === dircolors ===
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === direnv ===
 - [[diary/2026-04-25#Journal 2026-04-25#`pixi` Data Science Project Template#pixi-cookiecutter]]
@@ -530,6 +545,9 @@
 === leche ===
 - [[diary/2026-11-01#Journal 2026-11-01#Arroz con Leche]]
 
+=== less ===
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
+
 === license ===
 - [[diary/2025-01-19#Journal 2025-01-19#Ubuntu 24.04 Clean Installation#Using Miniconda with Conda-Forge to Avoid Anaconda Licensing Issues]]
 
@@ -628,6 +646,8 @@
 - [[diary/2024-12-14#Journal 2024-12-14#Neovide, NeoVim and Telescope-Nvim]]
 - [[diary/2025-02-17#Journal 2025-02-17#NeoVim]]
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications#Vim in Windows Terminal]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === nested_syntaxes ===
 - [[diary/2024-11-23#Journal 2024-11-23#Vimwiki Temporary Wiki Nested Syntax]]
@@ -745,6 +765,9 @@
 
 === prose ===
 - [[diary/2024-03-08#Journal 2024-03-08#Ventilated Prose and Semantic Line Breaks]]
+
+=== psreadline ===
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === pudding ===
 - [[diary/2026-11-01#Journal 2026-11-01#Arroz con Leche]]
@@ -938,6 +961,7 @@
 
 === taskwarrior ===
 - [[diary/2026-02-27#Journal 2026-02-27#Taskwiki Taskwarrior Annotations]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === taskwiki ===
 - [[diary/2023-09-02#Journal 2023-09-02#Taskwiki ImportError]]
@@ -962,6 +986,7 @@
 
 === tinty ===
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 
 === toast ===
 - [[Beans#Dried Beans Recipes#Baked Eggs and Beans on Toast]]
@@ -1029,6 +1054,8 @@
 - [[diary/2026-05-08#Journal 2026-05-08#Vim Pandoc Compiler]]
 - [[diary/2026-09-22#Journal 2026-09-22#Installing Vim 9.2 on Debian 13 Trixie]]
 - [[diary/2026-10-03#Journal 2026-10-03#Consistent Color Scheme for Windows Terminal, Vim, and Dircolors]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications#Vim in Windows Terminal]]
+- [[diary/2026-11-07#Journal 2026-11-07#Consistent Color Scheme for Windows, WSL and Applications]]
 - [[windows_config#Microsoft Windows Configuration#Vim Installation and Update]]
 
 === vim-fugitive ===

@@ -3,6 +3,8 @@
 == Consistent Color Scheme for Windows Terminal, Vim, and Dircolors ==
 :vim:neovim:WindowsTerminal:dircolors:LS_COLORS:tinty:
 
+Follow-up: [[diary:2026-11-07|2026-11-07 Consistent Color Scheme for Windows, WSL and Applications]].
+
 - [[https://github.com/EdenEast/nightfox.nvim|EdenEast nightfox.nvim]] does not support terminal Vim.
   `ctermbg` and `ctermfg` use incompatible defaults.
 - [[https://github.com/tinted-theming/tinted-vim|tinted-theming / tinted-vim]] provides
