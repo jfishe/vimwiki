@@ -79,7 +79,9 @@ publish [Github Pages][gh-pages]:
    `docs/**/*.html`. Vimwiki writes anchors with raw spaces, e.g.
    `href="#Generated Tags-fzf"`, which are not valid URLs and confuse crawlers
    (see [#5](https://github.com/jfishe/vimwiki/issues/5)). Element `id`s are
-   unchanged.
+   unchanged. It also encodes the hrefs in `docs/rss.xml` and resolves them
+   against each item's `<link>`, because feed validators reject spaces and
+   readers can't resolve relative links.
 4. pre-push: `ghp-import` publishes `docs/` to the `gh-pages` branch.
 
 - `git config ghppages.push true` enables publishing; otherwise step 4 is
