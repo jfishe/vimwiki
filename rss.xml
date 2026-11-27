@@ -1,0 +1,1969 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+ <title>Diary</title>
+ <link>https://jfishe.github.io/vimwiki/diary/diary.html</link>
+ <description>Diary</description>
+ <pubDate>Fri, 27 Nov 2026 11:51:43 -0800</pubDate>
+ <atom:link href="https://jfishe.github.io/vimwiki/rss.xml" rel="self" type="application/rss+xml" />
+ <item>
+  <title>Journal 2026-11-27</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-11-27.html</link>
+  <guid isPermaLink="false">2026-11-27</guid>
+  <description><![CDATA[
+<div id="Journal 2026-11-27"><h1 id="Journal 2026-11-27" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-27.html#Journal%202026-11-27">Journal 2026-11-27</a></h1></div>
+
+<div id="Journal 2026-11-27-Feral Cat House"><h2 id="Feral Cat House" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-27.html#Journal%202026-11-27-Feral%20Cat%20House">Feral Cat House</a></h2></div>
+<p>
+<span id="Journal 2026-11-27-Feral Cat House-cat"></span><span class="tag" id="cat">cat</span> <span id="Journal 2026-11-27-Feral Cat House-house"></span><span class="tag" id="house">house</span> <span id="Journal 2026-11-27-Feral Cat House-heater"></span><span class="tag" id="heater">heater</span>
+</p>
+
+<p>
+We first purchased <a href="https://www.amazon.com/dp/B07W4WNQZG">Rockever Large Outdoor Cat House</a>,
+Wooden Feral Cat Shelter with Escape Door,
+in May 2024, to replace Jack's soft-sided house.
+Jack sits on top to watch our front window,
+so a hard top is important.
+We added the <a href="https://www.amazon.com/dp/B0FH6Y5RWQ">Rockever 2-Layer Outdoor Cat House</a>,
+with Heated Pad Weatherproof Cat Shelter,
+for Caspiana.
+With only one exit on each floor,
+we have to leave the large access doors open,
+so heat retention in the winter is poor.
+Roof access in Jack's house is better for cleaning and
+leaving open in warm weather for new cat adaptation.
+</p>
+
+<p>
+We re-ordered Jack's house for Caspiana.
+Hopefully the heating pad is automatic like the original.
+The 2-Layer house requires manual restart of the timer,
+each day.
+</p>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-11-07</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-11-07.html</link>
+  <guid isPermaLink="false">2026-11-07</guid>
+  <description><![CDATA[
+<div id="Journal 2026-11-07"><h1 id="Journal 2026-11-07" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07">Journal 2026-11-07</a></h1></div>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications"><h2 id="Consistent Color Scheme for Windows, WSL and Applications" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications">Consistent Color Scheme for Windows, WSL and Applications</a></h2></div>
+<p>
+<span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-neovim"></span><span class="tag" id="neovim">neovim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-WindowsTerminal"></span><span class="tag" id="WindowsTerminal">WindowsTerminal</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-dircolors"></span><span class="tag" id="dircolors">dircolors</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-LS_COLORS"></span><span class="tag" id="LS_COLORS">LS_COLORS</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-tinty"></span><span class="tag" id="tinty">tinty</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-psreadline"></span><span class="tag" id="psreadline">psreadline</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-delta"></span><span class="tag" id="delta">delta</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-taskwarrior"></span><span class="tag" id="taskwarrior">taskwarrior</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-bat"></span><span class="tag" id="bat">bat</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-less"></span><span class="tag" id="less">less</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-claude-code"></span><span class="tag" id="claude-code">claude-code</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-ConPTY"></span><span class="tag" id="ConPTY">ConPTY</span>
+</p>
+
+<p>
+Follow-up to <a href="https://jfishe.github.io/vimwiki/diary/2026-10-03.html">2026-10-03 Consistent Color Scheme</a>:
+one <a href="https://github.com/tinted-theming/tinty">tinty</a> scheme drives
+Windows Terminal, <code>zsh</code>, <code>pwsh</code>, <code>dircolors</code>, PSReadLine, <code>delta</code>,
+Taskwarrior and Claude Code from WSL.
+</p>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Default Configuration"><h3 id="Default Configuration" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Default%20Configuration">Default Configuration</a></h3></div>
+
+<ul>
+<li>
+Start with stock <code>tinted-shell</code> in <a href="https://github.com/jfishe/dotfiles">jfishe/dotfiles</a>.
+
+<li>
+Set the default ring
+  to <code>tinted8-solarized8-dark</code> and <code>tinted8-solarized8-light</code>.
+
+<li>
+<code>zshrc</code> integration:
+
+<ul>
+<li>
+Remove <code>zsh-dircolors-solarized</code> submodule.
+    <code>_tinty_dircolors</code> processes <code>~/.dircolors</code> and
+    sets completion <code>list-colors</code>.
+    A <code>tinty()</code> wrapper re-runs it after <code>apply</code>, <code>cycle</code> or <code>init</code>.
+
+<li>
+Shell start sources the applied tinted-shell script,
+    <code>~/.local/share/tinted-theming/tinty/tinted-shell-scripts-file.sh</code>,
+    instead of running <code>tinty init</code>.
+    <code>init</code> re-renders the extras schemes and
+    re-runs every hook (~0.45 s).
+    <code>tinty apply</code> rebuilds the script.
+
+<li>
+Vim/Neovim <code>:terminal</code> answers tinted-shell's OSC 10/11 queries,
+    which echo as garbage.
+    Skip sourcing it when <code>\(VIM_TERMINAL</code> or <code>\)NVIM</code> is set.
+
+<li>
+<code>less</code> status line and search matches use reverse video,
+    so they stay readable on any scheme.
+    Dropped the oh-my-zsh <code>colorize</code> plugin.
+<pre zsh>
+less_termcap[so]=$'\e[7m'   # standout on:  SGR 7, reverse video
+less_termcap[se]=$'\e[27m'  # standout off: SGR 27, reverse off only
+</pre>
+
+</ul>
+<li>
+<code>~/.config/bat/config</code> sets <code>--theme="ansi"</code>,
+  so <code>bat</code> uses the terminal palette,
+  like delta's <code>syntax-theme = ansi</code>.
+
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Schemes: tinted-colortemplate"><h3 id="Schemes: tinted-colortemplate" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Schemes:%20tinted-colortemplate">Schemes: tinted-colortemplate</a></h3></div>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-colortemplate">jfishe/tinted-colortemplate</a>
+  <code>colortemplate2tinty</code> converts
+  <a href="https://codeberg.org/lifepillar/vim-colortemplate">vim-colortemplate</a>
+  sources into tinted8, base24 and base16 schemes,
+  so everything else matches the hand-tuned Vim color scheme.
+
+<li>
+First source: <code>vim-solarized8</code>.
+  Variants <code>solarized8</code>, <code>-flat</code>, <code>-high</code>, <code>-low</code>, each in dark and light.
+
+<li>
+Names are <code>&lt;system&gt;-&lt;variant&gt;-&lt;background&gt;</code>,
+  e.g. <code>tinted8-solarized8-dark</code>.
+
+<li>
+Published as a <code>[[schemes.extras]]</code> repository.
+  This needs tinty 0.35.0 or later.
+  Older tinty needs symlinks into
+  <code>$(tinty config --data-dir-path)/custom-schemes/&lt;system&gt;</code>.
+
+<li>
+Included:
+
+<ul>
+<li>
+<code>vim-wwdc16-theme</code>
+
+<li>
+<code>vim-wwdc17-theme</code>
+
+<li>
+<code>vim-gruvbox8</code>
+
+<li>
+<code>vim-solarized8</code>
+<pre toml>
+[[schemes.extras]]
+name = "tinted-colortemplate"
+path = "https://github.com/jfishe/tinted-colortemplate"
+</pre>
+
+</ul>
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Themes: Remote tinty Templates"><h3 id="Themes: Remote tinty Templates" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Themes:%20Remote%20tinty%20Templates">Themes: Remote tinty Templates</a></h3></div>
+
+<p>
+Each repo became a remote tinty <code>[[items]]</code> template.
+All support base16, base24 and tinted8.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>
+Repo
+</th>
+<th>
+Output
+</th>
+<th>
+Hook
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+tinted-dircolors
+</td>
+<td>
+<code>~/.dircolors</code>, <code>$USERPROFILE/.dircolors</code>
+</td>
+<td>
+<code>cp</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-psreadline
+</td>
+<td>
+<code>$USERPROFILE/.config/tinted-theming/Profile.Tinty.ps1</code>
+</td>
+<td>
+<code>cp</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-windows-terminal
+</td>
+<td>
+Windows Terminal <code>settings.json</code>
+</td>
+<td>
+<code>apply-scheme.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-delta
+</td>
+<td>
+<code>~/.config/delta/tinty.gitconfig</code> (both OSes)
+</td>
+<td>
+<code>apply-delta.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-taskwarrior
+</td>
+<td>
+tinty <code>tinted-taskwarrior-taskwarrior-file.theme</code>
+</td>
+<td>
+<code>quantize.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-claude-code
+</td>
+<td>
+<code>~/.claude/themes/tinty.json</code> (both OSes)
+</td>
+<td>
+<code>node</code>
+</td>
+</tr>
+</tbody>
+</table>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-dircolors">jfishe/tinted-dircolors</a>
+
+<li>
+<a href="https://github.com/jfishe/tinted-psreadline">jfishe/tinted-psreadline</a>
+
+<ul>
+<li>
+One fixed path shared by PowerShell Core <code>pwsh</code> and
+    Windows PowerShell <code>powershell</code> 5.1.
+
+<li>
+Tokens drawn in the default foreground keep <code>\e[39m</code>, so they follow the
+    Windows Terminal scheme.
+<table class='center'>
+<thead>
+<tr>
+<th>
+Sequence
+</th>
+<th>
+Meaning
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<code>\e[38;2;R;G;Bm</code>
+</td>
+<td>
+foreground set to an exact 24-bit RGB color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[39m</code>
+</td>
+<td>
+default foreground color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[49m</code>
+</td>
+<td>
+default background color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[7m</code>
+</td>
+<td>
+reverse video (<code>ListPredictionSelected</code>)
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[27m</code>
+</td>
+<td>
+reverse video off, other attributes kept
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[0m</code>
+</td>
+<td>
+reset all attributes
+</td>
+</tr>
+</tbody>
+</table>
+
+</ul>
+<li>
+<a href="https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#text-formatting">Microsoft Console Virtual Terminal Sequences: Text Formatting</a>
+  is the official list of sequences <code>conhost</code> supports;
+  anything missing is a candidate for being mangled.
+
+<li>
+<a href="https://invisible-island.net/xterm/ctlseqs/ctlseqs.html">XTerm Control Sequences</a>
+  (search "Character Attributes (SGR)").
+
+<li>
+The ITU <a href="https://www.itu.int/rec/dologin_pub.asp?lang=e&amp;id=T-REC-T.416-199303-I!!PDF-E&amp;type=items">T.416 Information technology - Open Document Architecture (ODA) and interchange format: Character content architectures</a>,
+  uses colon ":" as the separator character instead.
+  According to
+  <a href="https://github.com/microsoft/terminal/issues/17426">WT Issue #17426</a>
+  Windows Terminal has mixed behavior with various escape codes.
+
+</ul>
+<dl>
+<dt>SGR</dt>
+<dd><a href="https://en.wikipedia.org/wiki/ANSI_escape_code#SGR">Select Graphic Rendition</a></dd>
+<dd>ANSI escape sequences of the form <code>ESC[&lt;params&gt;m</code> that control text styling—such as colors, bold, italic, underline, and more—using numeric parameters like 0 (reset), 1 (bold), 31 (red), and <code>38;2;r;g;b</code> (24‑bit color).</dd>
+</dl>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-windows-terminal">jfishe/tinted-windows-terminal</a>
+
+<ul>
+<li>
+finds <code>settings.json</code> through <code>$USERPROFILE</code>.
+
+</ul>
+<li>
+<a href="https://github.com/jfishe/tinted-delta">jfishe/tinted-delta</a>
+
+<ul>
+<li>
+Sets <code>dark</code>/<code>light</code> from the scheme variant, so delta does not guess.
+
+<li>
+<code>syntax-theme = ansi</code>. The <code>base16</code> theme draws plain text in ANSI 7,
+    which is unreadable on light tinted8 schemes.
+
+<li>
+<code>true-color = always</code>, because <code>COLORTERM</code> is often unset in WSL.
+
+<li>
+Added/removed lines blend the scheme background 20% (line) and 40%
+    (changed words) toward green/red. The blend backs off to keep the
+    foreground readable and changed words distinct.
+
+</ul>
+<li>
+<a href="https://github.com/jfishe/tinted-taskwarrior">jfishe/tinted-taskwarrior</a>
+
+<ul>
+<li>
+Each built file is an <code>include</code>-able taskrc color theme.
+
+<li>
+Taskwarrior accepts at most 256 colors. <code>quantize.py</code> maps each
+    <code>hex:RRGGBB</code> token to the nearest (CIEDE2000) xterm-256 cube or gray entry,
+    skipping 16-21, which tinted-shell redefines.
+
+<li>
+As the hook it quantizes themes tinty renders at apply time
+    (extras and generated schemes).
+
+<li>
+Use it from a taskrc. A missing include file is fatal,
+    so apply a scheme first:
+    <code>include ~/.local/share/tinted-theming/tinty/tinted-taskwarrior-taskwarrior-file.theme</code>
+
+<li>
+<code>install.sh</code> adds <code>python3-six</code>, which taskwiki requires.
+
+</ul>
+<li>
+<a href="https://github.com/tinted-theming/tinted-claude-code">tinted-theming/tinted-claude-code</a>
+  (upstream)
+
+<ul>
+<li>
+Each theme is a <code>node</code> script that prints the Claude Code theme JSON.
+
+<li>
+The hook writes it to a <code>mktemp</code> file, then copies it to
+    <code>.claude/themes/tinty.json</code> under <code>\(HOME</code> and <code>\)USERPROFILE</code>.
+
+<li>
+<code>~/.config/tinted-theming/tinty/claude-selection.mjs</code>
+    cleans up the theme before the hook installs it,
+    because themes do not support <code>selectionFg</code>.
+    If the selection contrast is below 3:1,
+    it blends the accent blue into the background <code>selectionBg</code>
+    to make a new selection color.
+    If a scheme's selection is already readable,
+    the script leaves it alone.
+
+</ul>
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Integration with dotfiles and chezmoi"><h3 id="Integration with dotfiles and chezmoi" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Integration%20with%20dotfiles%20and%20chezmoi">Integration with dotfiles and chezmoi</a></h3></div>
+
+<ul>
+<li>
+WSL, <a href="https://github.com/jfishe/dotfiles">jfishe/dotfiles</a>.
+  Add <code>~/.dotfiles/config/tinted-theming/tinty/config.toml</code>.
+  In plain Linux <code>$USERPROFILE</code> is unset, so the Windows copy is skipped.
+<pre toml>
+[[items]]
+name = "tinted-dircolors"
+path = "https://github.com/jfishe/tinted-dircolors"
+themes-dir = "dircolors"
+hook = "for d in \"$HOME\" ${USERPROFILE:+\"$USERPROFILE\"}; do cp -f %f \"$d/.dircolors\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-psreadline"
+path = "https://github.com/jfishe/tinted-psreadline"
+themes-dir = "psreadline"
+hook = "for d in ${USERPROFILE:+\"$USERPROFILE/.config/tinted-theming\"}; do mkdir -p \"$d\" &amp;&amp; cp -f %f \"$d/Profile.Tinty.ps1\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-delta"
+path = "https://github.com/jfishe/tinted-delta"
+themes-dir = "delta"
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-delta/apply-delta.py %f ~/.config/delta/tinty.gitconfig ${USERPROFILE:+\"$USERPROFILE/.config/delta/tinty.gitconfig\"}"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-taskwarrior"
+path = "https://github.com/jfishe/tinted-taskwarrior"
+themes-dir = "taskwarrior"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-taskwarrior/quantize.py %f"
+
+[[items]]
+name = "tinted-claude-code"
+path = "https://github.com/tinted-theming/tinted-claude-code"
+themes-dir = "scripts"
+theme-file-extension = ".js"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = """
+  # Never use single quotes in this hook: the global shell setting wraps it in them.
+  tmpfile=$(mktemp -p "${TMPDIR:-/tmp}" --suffix .json) &amp;&amp;
+  node "$TINTY_THEME_FILE_PATH" &gt; "$tmpfile" &amp;&amp;
+  for d in "$HOME" ${USERPROFILE:+"$USERPROFILE"}
+  do
+    mkdir -p "$d/.claude/themes" &amp;&amp;
+    cp -f "$tmpfile" "$d/.claude/themes/tinty.json"
+  done
+  rm -f "$tmpfile"
+  """
+</pre>
+
+<li>
+Windows, <a href="https://github.com/jfishe/dotfiles-chezmoi">jfishe/dotfiles-chezmoi</a>
+  commits a snapshot of the tinty output, so Windows profiles load without
+  tinty.
+
+<li>
+<a href="https://github.com/jfishe/WindowsPowerShell">jfishe/WindowsPowerShell</a> and
+  <a href="https://github.com/jfishe/PowerShell">jfishe/PowerShell</a> profiles,
+  <code>$global:__TintyFiles</code>, track the time stamps
+  of <code>Profile.Tinty.ps1</code> and <code>~\.dircolors</code>.
+  The prompt reloads them when they change,
+  so <code>tinty apply</code> in WSL recolors open PowerShell sessions.
+
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Data Flow"><h3 id="Data Flow" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Data%20Flow">Data Flow</a></h3></div>
+
+<p>
+<code>tinty apply $(tinty list | fzf)</code>
+</p>
+
+<pre text>
+  ├─ tinted-shell             → terminal palette (OSC), current shell
+  ├─ tinted-dircolors         → ~/.dircolors, %USERPROFILE%\.dircolors
+  │                               zsh: tinty() wrapper re-evals LS_COLORS
+  │                               pwsh: prompt reloads on timestamp change
+  ├─ tinted-psreadline        → %USERPROFILE%\.config\tinted-theming\Profile.Tinty.ps1
+  ├─ tinted-windows-terminal  → Windows Terminal settings.json
+  ├─ tinted-delta             → ~/.config/delta/tinty.gitconfig (WSL + Windows)
+  │                               git [include] in .gitconfig
+  ├─ tinted-taskwarrior       → tinted-taskwarrior-taskwarrior-file.theme
+  │                               quantize.py → xterm-256; taskrc include
+  └─ tinted-claude-code       → ~/.claude/themes/tinty.json (WSL + Windows)
+</pre>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal"><h3 id="Vim in Windows Terminal" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Vim%20in%20Windows%20Terminal">Vim in Windows Terminal</a></h3></div>
+<p>
+<span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-neovim"></span><span class="tag" id="neovim">neovim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-WindowsTerminal"></span><span class="tag" id="WindowsTerminal">WindowsTerminal</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-ConPTY"></span><span class="tag" id="ConPTY">ConPTY</span>
+</p>
+
+<p>
+<a href="https://github.com/jfishe/vimfiles">jfishe/vimfiles</a>:
+</p>
+
+<ul>
+<li>
+ConPTY (WSL in Windows Terminal) misparses the semicolon forms of the
+  underline color, <code>ESC[58;2;R;G;Bm</code> and <code>ESC[58;5;Nm</code>, as SGR 2 (faint) or
+  SGR 5 (blink) plus stray codes. Use the colon forms.
+
+<li>
+ConPTY can deliver the cursor-position reply to <code>t_u7</code> (<code>ESC[r;cR</code>) late,
+  and it leaks into the buffer. Clear <code>t_u7</code> when <code>$WT_SESSION</code> is set.
+  Fixing the semicolons seems to resolve <code>t_u7</code> too,
+  so the override may not be needed.
+<pre vim>
+let &amp;t_8u = "\e[58:2::%lu:%lu:%lum"
+let &amp;t_AU = "\e[58:5:%dm"
+" if exists('$WT_SESSION')
+"   let &amp;t_u7 = ''
+" endif
+</pre>
+
+<li>
+<code>wwdc16</code>, <code>gruvbox8</code> and <code>solarized8</code> use <code>cterm=underline</code> for <code>Spell*</code>
+  (undercurl only in the GUI).
+  A <code>ColorScheme</code> <code>autocmd</code> sets <code>cterm=undercurl,bold</code>, keeping any italic,
+  reverse or standout, so terminal Vim draws the colored undercurl.
+
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-11-01</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-11-01.html</link>
+  <guid isPermaLink="false">2026-11-01</guid>
+  <description><![CDATA[
+<div id="Journal 2026-11-01"><h1 id="Journal 2026-11-01" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01">Journal 2026-11-01</a></h1></div>
+
+<div id="Journal 2026-11-01-Arroz con Leche"><h2 id="Arroz con Leche" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche">Arroz con Leche</a></h2></div>
+<p>
+<span id="Journal 2026-11-01-Arroz con Leche-rice"></span><span class="tag" id="rice">rice</span> <span id="Journal 2026-11-01-Arroz con Leche-leche"></span><span class="tag" id="leche">leche</span> <span id="Journal 2026-11-01-Arroz con Leche-milk"></span><span class="tag" id="milk">milk</span> <span id="Journal 2026-11-01-Arroz con Leche-pudding"></span><span class="tag" id="pudding">pudding</span> <span id="Journal 2026-11-01-Arroz con Leche-recipe"></span><span class="tag" id="recipe">recipe</span>
+</p>
+
+<div id="Journal 2026-11-01-Arroz con Leche-Ingredients"><h3 id="Ingredients" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Ingredients">Ingredients</a></h3></div>
+
+<div id="Journal 2026-11-01-Arroz con Leche-Ingredients-Rice"><h4 id="Rice" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Ingredients-Rice">Rice</a></h4></div>
+
+<ul>
+<li>
+3 cups (600 g) long-grain white rice, rinsed until water runs clear
+
+<li>
+7½ cups (1.8 L) water
+
+<li>
+3 cinnamon sticks
+
+<li>
+Peel of 1½ oranges, wide strips, no white pith (optional)
+
+<li>
+¾ tsp kosher salt
+
+</ul>
+<div id="Journal 2026-11-01-Arroz con Leche-Ingredients-Milks"><h4 id="Milks" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Ingredients-Milks">Milks</a></h4></div>
+
+<ul>
+<li>
+¾ gallon (12 cups / 2.8 L) whole milk, divided
+
+<ul>
+<li>
+9 cups to cook
+
+<li>
+3 cups reserved for thinning
+
+</ul>
+<li>
+3 cans (14 oz / 397 g each) sweetened condensed milk
+
+<li>
+3 cans (12 oz / 354 ml each) evaporated milk
+
+<li>
+1½ tbsp vanilla extract
+
+</ul>
+<div id="Journal 2026-11-01-Arroz con Leche-Ingredients-Toppings (optional, on the side)"><h4 id="Toppings (optional, on the side)" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Ingredients-Toppings%20(optional,%20on%20the%20side)">Toppings (optional, on the side)</a></h4></div>
+
+<ul>
+<li>
+¾ cup raisins
+
+<li>
+¾ cup dried cranberries, roughly chopped
+
+<li>
+Ground cinnamon for dusting
+
+</ul>
+<div id="Journal 2026-11-01-Arroz con Leche-Instructions"><h3 id="Instructions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Instructions">Instructions</a></h3></div>
+
+<div id="Journal 2026-11-01-Arroz con Leche-Instructions-1. Soften the Rice"><h4 id="1. Soften the Rice" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Instructions-1.%20Soften%20the%20Rice">1. Soften the Rice</a></h4></div>
+
+<ol>
+<li>
+In a large stockpot (10 qt or larger), combine:
+
+<ul>
+<li>
+Rice
+
+<li>
+Water
+
+<li>
+Cinnamon sticks
+
+<li>
+Orange peel (if using)
+
+<li>
+Salt
+
+</ul>
+<li>
+Bring to a boil, reduce to a simmer, and cover.
+
+<li>
+Cook 20-25 minutes until the water is nearly absorbed
+   and the rice is very soft (softer than for a side dish).
+
+</ol>
+<div id="Journal 2026-11-01-Arroz con Leche-Instructions-2. Add the Milks"><h4 id="2. Add the Milks" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Instructions-2.%20Add%20the%20Milks">2. Add the Milks</a></h4></div>
+
+<ol>
+<li>
+Remove the orange peel.
+
+<li>
+Stir in:
+
+<ul>
+<li>
+9 cups whole milk
+
+<li>
+Sweetened condensed milk
+
+<li>
+Evaporated milk
+
+</ul>
+<li>
+Simmer uncovered over medium-low heat 25-35 minutes,
+   stirring often and scraping the bottom,
+   until the rice is tender enough to crush with the tongue
+   and the mixture is creamy but still soupy.
+
+<li>
+Remove from heat, remove the cinnamon sticks, and stir in the vanilla.
+   It thickens as it cools, so stop while it looks thinner than desired.
+
+</ol>
+<div id="Journal 2026-11-01-Arroz con Leche-Instructions-3. Plump the Dried Fruit"><h4 id="3. Plump the Dried Fruit" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Instructions-3.%20Plump%20the%20Dried%20Fruit">3. Plump the Dried Fruit</a></h4></div>
+
+<ol>
+<li>
+Cover raisins and chopped cranberries with boiling water (or hot milk).
+
+<li>
+Soak 15-20 minutes until very soft, then drain.
+
+<li>
+Serve in a bowl beside the crock pot so each diner can choose.
+
+</ol>
+<div id="Journal 2026-11-01-Arroz con Leche-Instructions-4. Hold and Serve"><h4 id="4. Hold and Serve" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Instructions-4.%20Hold%20and%20Serve">4. Hold and Serve</a></h4></div>
+
+<ol>
+<li>
+Transfer to slow cooker(s) on Warm or Low.
+
+<li>
+Stir every 30 minutes.
+   Add reserved milk ½ cup at a time to keep it runny.
+
+<li>
+Ladle into cups, dust with ground cinnamon,
+   and top with plumped fruit if desired.
+
+</ol>
+<div id="Journal 2026-11-01-Arroz con Leche-Notes"><h3 id="Notes" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-Notes">Notes</a></h3></div>
+
+<ul>
+<li>
+27 servings
+
+<li>
+Runny consistency aka Mexican style.
+
+<li>
+Serve warm from a crock pot,
+  with Thanksgiving breakfast.
+
+<li>
+Nut-free. Rice is cooked extra soft and fruit is plumped
+  and optional, for diners without teeth.
+
+<li>
+Yield is about 18 cups / 4½ qt (~⅔ cup per serving).
+  Use one 6-qt slow cooker.
+
+<li>
+Make ahead: cook the day before, cool quickly, and refrigerate.
+  Reheat in the slow cooker on Low 2-3 hours,
+  stirring in reserved milk to loosen.
+
+<li>
+Scorches easily once the milk is added;
+  use a heavy pot and keep stirring.
+
+<li>
+Prep Time: 10 minutes
+
+<li>
+Cook Time: about 1 hour
+
+</ul>
+<div id="Journal 2026-11-01-Arroz con Leche-References"><h3 id="References" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-11-01.html#Journal%202026-11-01-Arroz%20con%20Leche-References">References</a></h3></div>
+
+<ul>
+<li>
+<a href="https://lilluna.com/arroz-con-leche/">Arroz con Leche Recipe, by Kristyn Merkley</a>
+
+<li>
+<a href="https://lacooquette.com/arroz-con-leche-recipe-rice-pudding/">Arroz con Leche Recipe – (Rice Pudding), by La Cooquette</a>
+
+<li>
+<a href="https://www.muydelish.com/arroz-de-tres-leches/">Arroz con Leche (Mexican Rice Pudding), by Ana Frias</a>
+
+<li>
+<a href="https://www.isabeleats.com/arroz-con-leche-mexican-rice-pudding/">Arroz con Leche Recipe, by Isabel Orozco-Moore</a>
+
+<li>
+<a href="https://tastesbetterfromscratch.com/arroz-con-leche/">Arroz con Leche, by Lauren Allen</a>
+
+<li>
+<a href="https://shewearsmanyhats.com/arroz-con-leche-recipe/">Arroz Con Leche Recipe, by Amy Johnson</a>
+
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-10-17</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-10-17.html</link>
+  <guid isPermaLink="false">2026-10-17</guid>
+  <description><![CDATA[
+<div id="Journal 2026-10-17"><h1 id="Journal 2026-10-17" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17">Journal 2026-10-17</a></h1></div>
+
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider"><h2 id="French Apple and Herb Roasted Turkey with Spiced Apple Cider" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider">French Apple and Herb Roasted Turkey with Spiced Apple Cider</a></h2></div>
+<p>
+<span id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-turkey"></span><span class="tag" id="turkey">turkey</span> <span id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-apple"></span><span class="tag" id="apple">apple</span> <span id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-cider"></span><span class="tag" id="cider">cider</span> <span id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-herb"></span><span class="tag" id="herb">herb</span>
+</p>
+
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Ingredients"><h3 id="Ingredients" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Ingredients">Ingredients</a></h3></div>
+
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Ingredients-Turkey"><h4 id="Turkey" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Ingredients-Turkey">Turkey</a></h4></div>
+
+<ul>
+<li>
+1 whole turkey (25 lb / 11.3 kg)
+
+<li>
+6-8 apples, quartered
+
+<li>
+2 large onions, quartered
+
+<li>
+8 cloves garlic, crushed
+
+<li>
+1 orange, halved (optional but recommended)
+
+<li>
+12 tbsp (170 g) unsalted butter, softened
+
+<li>
+3 tbsp Dijon mustard
+
+<li>
+3 tbsp fresh thyme leaves
+
+<li>
+1 tbsp fresh rosemary, finely chopped
+
+<li>
+2-3 tsp kosher salt (17 g)
+
+<li>
+1 tsp freshly ground black pepper
+
+</ul>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Ingredients-Roasting Pan"><h4 id="Roasting Pan" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Ingredients-Roasting%20Pan">Roasting Pan</a></h4></div>
+
+<ul>
+<li>
+1½ cups spiced apple cider
+
+<li>
+2½ cups chicken stock
+
+<li>
+3-4 apples, sliced
+
+<li>
+4 shallots, halved
+
+<li>
+1 tbsp apple cider vinegar
+
+</ul>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Ingredients-Apple Cider Pan Sauce"><h4 id="Apple Cider Pan Sauce" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Ingredients-Apple%20Cider%20Pan%20Sauce">Apple Cider Pan Sauce</a></h4></div>
+
+<ul>
+<li>
+Reserved pan drippings
+
+<li>
+½ cup chicken stock
+
+<li>
+1 tbsp apple cider vinegar
+
+<li>
+4 tbsp cold butter
+
+<li>
+Salt and pepper to taste
+
+</ul>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions"><h3 id="Instructions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions">Instructions</a></h3></div>
+
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions-1. Prepare the Turkey"><h4 id="1. Prepare the Turkey" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions-1.%20Prepare%20the%20Turkey">1. Prepare the Turkey</a></h4></div>
+
+<ol>
+<li>
+Remove the turkey from the refrigerator 1 hour before cooking.
+
+<li>
+Preheat the convection oven to 300°F (150°C) Convection Roast.
+
+<li>
+Remove giblets and pat the turkey completely dry.
+
+<li>
+In a bowl combine:
+
+<ul>
+<li>
+Softened butter
+
+<li>
+Dijon mustard
+
+<li>
+Thyme
+
+<li>
+Rosemary
+
+<li>
+Salt
+
+<li>
+Pepper
+
+</ul>
+</ol>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions-2. Season the Turkey"><h4 id="2. Season the Turkey" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions-2.%20Season%20the%20Turkey">2. Season the Turkey</a></h4></div>
+
+<ol>
+<li>
+Gently loosen the skin over the breast without tearing it.
+
+<li>
+Spread about half of the herb butter under the breast skin.
+
+<li>
+Rub the remaining butter mixture over the entire turkey.
+
+<li>
+Fill the cavity with:
+
+<ul>
+<li>
+Quartered apples
+
+<li>
+Onions
+
+<li>
+Garlic
+
+<li>
+Orange halves (if using)
+
+</ul>
+<li>
+Tie the legs loosely with kitchen twine.
+
+</ol>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions-3. Prepare the Roasting Pan"><h4 id="3. Prepare the Roasting Pan" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions-3.%20Prepare%20the%20Roasting%20Pan">3. Prepare the Roasting Pan</a></h4></div>
+
+<ol>
+<li>
+Arrange in the bottom of a large roasting pan:
+
+<ul>
+<li>
+Sliced apples
+
+<li>
+Shallots
+
+</ul>
+<li>
+Pour in:
+
+<ul>
+<li>
+1½ cups spiced apple cider
+
+<li>
+2½ cups chicken stock
+
+<li>
+1 tbsp apple cider vinegar
+
+</ul>
+<li>
+Place the turkey on a roasting rack above the vegetables and liquid.
+
+</ol>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions-4. Roast"><h4 id="4. Roast" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions-4.%20Roast">4. Roast</a></h4></div>
+
+<ol>
+<li>
+Place turkey in the preheated oven.
+
+<ul>
+<li>
+Total cooking time: approximately 4-4¾ hours
+
+<li>
+Begin checking temperature at 3½ hours
+
+</ul>
+<li>
+Baste with pan juices every 45-60 minutes.
+
+<li>
+If the breast becomes deeply golden
+   before the turkey is finished,
+   tent loosely with aluminum foil.
+
+<li>
+Insert an instant-read thermometer into the thickest part of the thigh without touching bone.
+   The turkey is done when:
+
+<ul>
+<li>
+Breast reaches 165°F (74°C)
+
+<li>
+Thigh reaches 170-175°F (77-79°C)
+
+</ul>
+</ol>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Instructions-5. Rest"><h4 id="5. Rest" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Instructions-5.%20Rest">5. Rest</a></h4></div>
+
+<ol>
+<li>
+Transfer turkey to a carving board.
+
+<li>
+Tent loosely with foil and let rest for 30-45 minutes
+
+</ol>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Apple Cider Pan Sauce"><h3 id="Apple Cider Pan Sauce" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Apple%20Cider%20Pan%20Sauce">Apple Cider Pan Sauce</a></h3></div>
+
+<p>
+While the turkey rests:
+</p>
+
+<ul>
+<li>
+Strain the pan drippings into a saucepan.
+
+<li>
+Skim excess fat.
+
+<li>
+Add:
+
+<ul>
+<li>
+½ cup chicken stock
+
+<li>
+1 tbsp apple cider vinegar
+
+</ul>
+<li>
+Simmer until slightly reduced, about 10 minutes.
+
+<li>
+Remove from heat.
+
+<li>
+Whisk in 4 tbsp cold butter a little at a time.
+
+<li>
+Season with salt and pepper.
+
+</ul>
+<p>
+The sauce should be lightly savory with gentle apple and spice notes, not sweet.
+</p>
+
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-Notes"><h3 id="Notes" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-Notes">Notes</a></h3></div>
+
+<ul>
+<li>
+Convection oven temperature: 300°F (150°C)
+
+<li>
+Start checking internal temperature at 3½ hours.
+
+<li>
+Target temperatures:
+
+<ul>
+<li>
+Breast: 165°F (74°C)
+
+<li>
+Thigh: 170-175°F (77-79°C)
+
+</ul>
+<li>
+The orange helps balance the sweetness of the spiced cider.
+
+<li>
+The apple cider vinegar keeps the pan sauce savory and bright.
+
+<li>
+Serves: 12-16
+
+<li>
+Prep Time: 30-45 minutes
+
+<li>
+Cook Time: 4-4¾ hours
+
+<li>
+Resting Time: 30-45 minutes
+
+</ul>
+<div id="Journal 2026-10-17-French Apple and Herb Roasted Turkey with Spiced Apple Cider-References"><h3 id="References" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-French%20Apple%20and%20Herb%20Roasted%20Turkey%20with%20Spiced%20Apple%20Cider-References">References</a></h3></div>
+
+<ul>
+<li>
+USDA Food Safety and Inspection Service. Safe Minimum Internal Temperature Chart.
+
+<li>
+Butterball Turkey Roasting Guidelines.
+
+<li>
+America's Test Kitchen. Turkey Roasting Techniques.
+
+<li>
+Jacques Pépin and other classical French poultry roasting methods.
+
+</ul>
+<div id="Journal 2026-10-17-Turkey Bone Broth"><h2 id="Turkey Bone Broth" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-Turkey%20Bone%20Broth">Turkey Bone Broth</a></h2></div>
+<p>
+<span id="Journal 2026-10-17-Turkey Bone Broth-turkey"></span><span class="tag" id="turkey">turkey</span> <span id="Journal 2026-10-17-Turkey Bone Broth-stock"></span><span class="tag" id="stock">stock</span>
+</p>
+
+<div id="Journal 2026-10-17-Turkey Bone Broth-Ingredients"><h3 id="Ingredients" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-Turkey%20Bone%20Broth-Ingredients">Ingredients</a></h3></div>
+
+<ul>
+<li>
+1 turkey carcass (bones, skin, and leftover bits of meat)
+
+<li>
+1 large onion, quartered
+
+<li>
+2 carrots, roughly chopped
+
+<li>
+2 celery stalks, roughly chopped
+
+<li>
+3 cloves garlic, smashed
+
+<li>
+2 bay leaves
+
+<li>
+1 tsp whole black peppercorns
+
+<li>
+1 tbsp apple cider vinegar
+
+<li>
+12-16 cups cold water
+
+</ul>
+<div id="Journal 2026-10-17-Turkey Bone Broth-Instructions"><h3 id="Instructions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-Turkey%20Bone%20Broth-Instructions">Instructions</a></h3></div>
+
+<ol>
+<li>
+If the turkey bones are not already roasted, roast them at 400°F (200°C) for 30-40 minutes until browned.
+
+<li>
+Place the turkey bones, onion, carrots, celery, garlic, bay leaves, peppercorns, and vinegar in a large stockpot.
+
+<li>
+Cover with cold water.
+
+<li>
+Bring just to a boil.
+
+<li>
+Reduce heat immediately to a very gentle simmer.
+
+<li>
+Skim off any foam that rises during the first 30 minutes.
+
+<li>
+Simmer uncovered for 4-8 hours. Add more water if the bones become exposed.
+
+<li>
+Remove large bones and vegetables.
+
+<li>
+Strain through a fine-mesh sieve.
+
+<li>
+Cool quickly and refrigerate for up to 5 days or freeze for up to 6 months.
+
+</ol>
+<div id="Journal 2026-10-17-Turkey Bone Broth-Notes"><h3 id="Notes" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-17.html#Journal%202026-10-17-Turkey%20Bone%20Broth-Notes">Notes</a></h3></div>
+
+<ul>
+<li>
+A well-made broth will often gel when chilled due to the collagen extracted from the turkey bones.
+
+<li>
+Optional additions: parsley stems, thyme, rosemary, or mushroom stems.
+
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-10-11</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-10-11.html</link>
+  <guid isPermaLink="false">2026-10-11</guid>
+  <description><![CDATA[
+<div id="Journal 2026-10-11"><h1 id="Journal 2026-10-11" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11">Journal 2026-10-11</a></h1></div>
+
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup"><h2 id="U.S. Senate Bean Soup" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup">U.S. Senate Bean Soup</a></h2></div>
+<p>
+<span id="Journal 2026-10-11-U.S. Senate Bean Soup-bean"></span><span class="tag" id="bean">bean</span> <span id="Journal 2026-10-11-U.S. Senate Bean Soup-soup"></span><span class="tag" id="soup">soup</span>
+</p>
+
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-References"><h3 id="References" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-References">References</a></h3></div>
+
+<p>
+Derived from <a href="https://www.senate.gov/about/traditions-symbols/senate-bean-soup.htm">U.S. Senate historical article: "Senate Bean Soup"</a>.
+</p>
+
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Ingredients"><h3 id="Ingredients" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Ingredients">Ingredients</a></h3></div>
+
+<ul>
+<li>
+4 lb dried navy beans
+
+<li>
+3-4 lb smoked ham hocks
+
+<ul>
+<li>
+or 2 lb diced ham plus 2 ham hocks
+
+</ul>
+<li>
+4 medium onions, finely chopped
+
+<li>
+6 celery stalks, diced (optional)
+
+<li>
+6 cloves garlic, minced
+
+<li>
+4 qt water for soaking beans
+
+<li>
+12 qt water or chicken stock for cooking
+
+<li>
+4 Tbsp butter
+
+<li>
+2 Tbsp salt, or to taste
+
+<li>
+2 tsp black pepper
+
+<li>
+1 tsp cayenne pepper (optional)
+
+<li>
+2 bay leaves
+
+</ul>
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Instructions"><h3 id="Instructions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Instructions">Instructions</a></h3></div>
+
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Instructions-Cook the Ham Hocks"><h4 id="Cook the Ham Hocks" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Instructions-Cook%20the%20Ham%20Hocks">Cook the Ham Hocks</a></h4></div>
+
+<ol>
+<li>
+Place ham hocks in a 20+ quart stockpot.
+
+<li>
+Add 12 quarts of water or stock.
+
+<li>
+Simmer for 1½-2 hours until the meat is tender.
+
+</ol>
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Instructions-Sauté Vegetables"><h4 id="Sauté Vegetables" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Instructions-Saut%C3%A9%20Vegetables">Sauté Vegetables</a></h4></div>
+
+<ol>
+<li>
+Melt butter in a skillet.
+
+<li>
+Sauté onions, celery, and garlic until softened.
+
+</ol>
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Instructions-Make the Soup"><h4 id="Make the Soup" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Instructions-Make%20the%20Soup">Make the Soup</a></h4></div>
+
+<ol>
+<li>
+Add beans and sautéed vegetables to the stockpot.
+
+<li>
+Add bay leaves, black pepper, and cayenne (if using).
+
+<li>
+Simmer gently for 2-3 hours, stirring occasionally.
+
+<li>
+Cook until beans are very tender.
+
+</ol>
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Instructions-Finish"><h4 id="Finish" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Instructions-Finish">Finish</a></h4></div>
+
+<ol>
+<li>
+Remove ham hocks from the pot.
+
+<li>
+Pull meat from the bones and chop.
+
+<li>
+Return meat to the soup.
+
+<li>
+Discard bones, skin, and bay leaves.
+
+<li>
+Season with salt and additional pepper to taste.
+
+</ol>
+<div id="Journal 2026-10-11-U.S. Senate Bean Soup-Notes"><h3 id="Notes" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-11.html#Journal%202026-10-11-U.S.%20Senate%20Bean%20Soup-Notes">Notes</a></h3></div>
+
+<p>
+Yields approximately 14-16 quarts (60-70 one-cup servings)
+</p>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-10-03</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-10-03.html</link>
+  <guid isPermaLink="false">2026-10-03</guid>
+  <description><![CDATA[
+<div id="Journal 2026-10-03"><h1 id="Journal 2026-10-03" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-03.html#Journal%202026-10-03">Journal 2026-10-03</a></h1></div>
+
+<div id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors"><h2 id="Consistent Color Scheme for Windows Terminal, Vim, and Dircolors" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-10-03.html#Journal%202026-10-03-Consistent%20Color%20Scheme%20for%20Windows%20Terminal,%20Vim,%20and%20Dircolors">Consistent Color Scheme for Windows Terminal, Vim, and Dircolors</a></h2></div>
+<p>
+<span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-neovim"></span><span class="tag" id="neovim">neovim</span> <span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-WindowsTerminal"></span><span class="tag" id="WindowsTerminal">WindowsTerminal</span> <span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-dircolors"></span><span class="tag" id="dircolors">dircolors</span> <span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-LS_COLORS"></span><span class="tag" id="LS_COLORS">LS_COLORS</span> <span id="Journal 2026-10-03-Consistent Color Scheme for Windows Terminal, Vim, and Dircolors-tinty"></span><span class="tag" id="tinty">tinty</span>
+</p>
+
+<p>
+Follow-up: <a href="https://jfishe.github.io/vimwiki/diary/2026-11-07.html">2026-11-07 Consistent Color Scheme for Windows, WSL and Applications</a>.
+</p>
+
+<ul>
+<li>
+<a href="https://github.com/EdenEast/nightfox.nvim">EdenEast nightfox.nvim</a> does not support terminal Vim.
+  <code>ctermbg</code> and <code>ctermfg</code> use incompatible defaults.
+
+<li>
+<a href="https://github.com/tinted-theming/tinted-vim">tinted-theming / tinted-vim</a> provides
+  <a href="https://tinted-theming.github.io/tinted-gallery/">Tinted Gallery</a>.
+
+<ul>
+<li>
+Unify <code>tinted-theming</code> across Windows, WSL and Vim.
+
+<li>
+Port <code>vim-solarized8</code> to <code>tinted-theming</code>.
+
+<li>
+Update <code>dircolors</code> on <code>zsh</code> and <code>pwsh</code>.
+
+<li>
+Update WindowsTerminal colorschemes
+    so <code>zsh</code> and <code>pwsh</code> are compatible with terminal vim
+
+<li>
+Update <code>PSReadline</code> color options.
+
+<li>
+<a href="https://github.com/jfishe/tinted-colortemplate">tinted-colortemplate</a>
+
+<li>
+<a href="https://github.com/jfishe/tinted-windows-terminal">tinted-windows-terminal</a>
+
+<li>
+<a href="https://github.com/jfishe/tinted-psreadline">tinted-psreadline</a>
+
+<li>
+<a href="https://github.com/jfishe/tinted-dircolors">tinted-dircolors</a>
+
+<li>
+Unify PowerShell 5.1 and 7 profiles:
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/WindowsPowerShell">jfishe/WindowsPowerShell</a>
+
+<li>
+<a href="https://github.com/jfishe/PowerShell">jfishe/PowerShell</a>
+
+</ul>
+<li>
+Add <code>dircolors</code> and <code>Profile.Tinty.ps1</code>
+    to <a href="https://github.com/jfishe/dotfiles-chezmoi">jfishe/dotfiles-chezmoi</a>
+    so profiles load without <code>tinty</code>.
+
+</ul>
+<li>
+Fix Vim terminal underline defaults.
+  Neovim and gvim already support.
+  <a href="https://github.com/jfishe/vimfiles">jfishe/vimfiles</a>
+<table>
+<thead>
+<tr>
+<th>
+Escape Sequence
+</th>
+<th>
+Meaning
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+"\e[4m"
+</td>
+<td>
+single underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:0m"
+</td>
+<td>
+no underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:1m"
+</td>
+<td>
+single underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:2m"
+</td>
+<td>
+double underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:3m"
+</td>
+<td>
+curly/wavy underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:4m"
+</td>
+<td>
+dotted underline
+</td>
+</tr>
+<tr>
+<td>
+"\e[4:5m"
+</td>
+<td>
+dashed underline
+</td>
+</tr>
+</tbody>
+</table>
+<pre vim>
+if !has('nvim') &amp;&amp; !has("gui_running") &amp;&amp; &amp;term =~# 'xterm'
+  " terminfo specifies Cs (cursor color) which Vim confuses for t_Cs.
+  " Vim has no builtin codes for the other underline styles.
+  let &amp;t_Ce = "\e[4:0m"
+  let &amp;t_Us = "\e[4:2m"
+  let &amp;t_Cs = "\e[4:3m"
+  let &amp;t_ds = "\e[4:4m"
+  let &amp;t_Ds = "\e[4:5m"
+endif
+
+if !has('nvim') &amp;&amp; !has("gui_running")
+  let g:solarized_visibility = "high"
+endif
+
+let g:solarized_termtrans = 1
+colorscheme solarized8
+</pre>
+
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-09-25</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-09-25.html</link>
+  <guid isPermaLink="false">2026-09-25</guid>
+  <description><![CDATA[
+<div id="Journal 2026-09-25"><h1 id="Journal 2026-09-25" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25">Journal 2026-09-25</a></h1></div>
+
+<div id="Journal 2026-09-25-Recovering Cholula Hot Sauce"><h2 id="Recovering Cholula Hot Sauce" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25-Recovering%20Cholula%20Hot%20Sauce">Recovering Cholula Hot Sauce</a></h2></div>
+<p>
+<span id="Journal 2026-09-25-Recovering Cholula Hot Sauce-hot_sauce"></span><span class="tag" id="hot_sauce">hot_sauce</span> <span id="Journal 2026-09-25-Recovering Cholula Hot Sauce-cholula"></span><span class="tag" id="cholula">cholula</span> <span id="Journal 2026-09-25-Recovering Cholula Hot Sauce-chile"></span><span class="tag" id="chile">chile</span> <span id="Journal 2026-09-25-Recovering Cholula Hot Sauce-arbol"></span><span class="tag" id="arbol">arbol</span> <span id="Journal 2026-09-25-Recovering Cholula Hot Sauce-pequin"></span><span class="tag" id="pequin">pequin</span>
+</p>
+
+<div id="Journal 2026-09-25-Recovering Cholula Hot Sauce-References"><h3 id="References" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25-Recovering%20Cholula%20Hot%20Sauce-References">References</a></h3></div>
+
+<ul>
+<li>
+<a href="https://chickensaucerecipes.com/cholula-hot-sauce-copycat-recipe/">Cholula Hot Sauce Copycat Recipe: Authentic Mexican Flavor in a Bottle</a>
+
+<li>
+<a href="https://cookupp.com/homemade-cholula-hot-sauce-recipe/">5-Minute Homemade Cholula Hot Sauce Recipe</a>
+
+<li>
+<a href="https://coolhunting.com/food-drink/cholula-chapala-factory/">Product of the Pepper: Inside Cholula's Chapala Factory</a>
+
+<li>
+<a href="https://eathealthy365.com/the-ultimate-homemade-cholula-hot-sauce-clone-recipe/">The Ultimate Homemade Cholula Hot Sauce Clone Recipe</a>
+
+<li>
+<a href="https://recipesreverie.com/cholula-hot-sauce/">Cholula Hot Sauce Recipe: Perfect Your Own Fiery Blend</a>
+
+<li>
+<a href="https://spicetosauce.com/cholula-hot-sauce-recipe/">Homemade Cholula Hot Sauce Recipe: Enjoy the Authentic Mexican Flavor</a>
+
+<li>
+<a href="https://rusticrootsliving.com/how-to-rehydrate-chili-peppers/">Rustic Roots Living, How to Rehydrate Chili Peppers: 3 Easy Methods</a>
+
+</ul>
+<div id="Journal 2026-09-25-Recovering Cholula Hot Sauce-Ingredients"><h3 id="Ingredients" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25-Recovering%20Cholula%20Hot%20Sauce-Ingredients">Ingredients</a></h3></div>
+
+<ul>
+<li>
+1-¼ cups water
+
+<li>
+¾ cup apple cider vinegar
+
+<li>
+16 g dried chiles de árbol, stems removed
+
+<li>
+4 g dried Pequín peppers (or more, to taste)
+
+<li>
+½ Tb ground sweet Hungarian paprika
+
+<li>
+1 tsp roasted garlic powder
+
+<li>
+½ tsp toasted onion powder
+
+<li>
+⅛ tsp cumin
+
+<li>
+¼ tsp Mexican oregano
+
+<li>
+¼ tsp black pepper
+
+<li>
+15 g salt
+
+<li>
+0.1–0.2 wt-% xanthan gum
+
+</ul>
+<div id="Journal 2026-09-25-Recovering Cholula Hot Sauce-Directions"><h3 id="Directions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25-Recovering%20Cholula%20Hot%20Sauce-Directions">Directions</a></h3></div>
+
+<ol>
+<li>
+Rinse chiles.
+
+<li>
+Cut with scissors into large pieces.
+
+<li>
+Combine ingredients in a pint mason jar.
+
+<li>
+Soak until peppers soften (~8 hours).
+
+<li>
+Heat over medium (6) heat to 180 °F (82 °C);
+   keep it at that temperature (5, stirring gently) for about 10 minutes.
+
+<li>
+Cover and cool, until no longer scalding hot.
+
+<li>
+Open windows and blend chiles with a small amount of liquid, until smooth.
+
+<li>
+Blend with remaining liquid.
+
+<li>
+Strain and weigh sauce.
+
+<li>
+Return to blender on low and slowly sprinkle 0.1 wt-% xanthan gum.
+
+<li>
+Wait 30 minutes and adjust thickness, if needed,
+    with 0.1–0.2 g xanthan gum.
+
+<li>
+Reheat to 180 °F (82 °C), pour into sterilized bottles, cap right away, and
+    turn the bottle upside down for a couple of minutes.
+
+<li>
+Refrigerate.
+
+</ol>
+<div id="Journal 2026-09-25-Recovering Cholula Hot Sauce-Notes"><h3 id="Notes" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-25.html#Journal%202026-09-25-Recovering%20Cholula%20Hot%20Sauce-Notes">Notes</a></h3></div>
+
+<ul>
+<li>
+Target 1,000 Scoville Heat Units (SHU)
+
+<li>
+Yield is 450–500 g.
+
+<li>
+50/50 white and cider vinegar lacked vinegar flavor.
+  Reduce water and shift to apple cider forward.
+
+<li>
+Toasted chiles were darker than Cholula and spicier.
+  Reduce Pequín, skip toasting, and remove seeds.
+  Order fresh chiles de árbol.
+
+<li>
+<a href="https://rusticrootsliving.com/how-to-rehydrate-chili-peppers/">Rustic Roots Living</a>
+  recommends steeping chiles at room temperature and not boiling
+  to retain volatile oils.
+  Ten minute hold at 180 °F along with all ingredients should work.
+  Consider steeping with all ingredients to merge flavors and hydrate spices.
+
+<li>
+Try 2 g Pequín chiles and
+  1 cup apple cider vinegar,
+  without white vinegar. Still too hot.
+
+<li>
+Return chile ratio to 20/5
+  and reduce chiles to target 1,000 SHU.
+  Increase salt to 15 g, closer to Cholula estimated, 29 g.
+  Reduce paprika and switch to sweet
+  to retain balance with chiles.
+
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-09-22</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-09-22.html</link>
+  <guid isPermaLink="false">2026-09-22</guid>
+  <description><![CDATA[
+<div id="Journal 2026-09-22"><h1 id="Journal 2026-09-22" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-22.html#Journal%202026-09-22">Journal 2026-09-22</a></h1></div>
+
+<div id="Journal 2026-09-22-Installing Vim 9.2 on Debian 13 Trixie"><h2 id="Installing Vim 9.2 on Debian 13 Trixie" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-09-22.html#Journal%202026-09-22-Installing%20Vim%209.2%20on%20Debian%2013%20Trixie">Installing Vim 9.2 on Debian 13 Trixie</a></h2></div>
+<p>
+<span id="Journal 2026-09-22-Installing Vim 9.2 on Debian 13 Trixie-Debian"></span><span class="tag" id="Debian">Debian</span> <span id="Journal 2026-09-22-Installing Vim 9.2 on Debian 13 Trixie-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-09-22-Installing Vim 9.2 on Debian 13 Trixie-vimtex"></span><span class="tag" id="vimtex">vimtex</span>
+</p>
+
+<ol>
+<li>
+Enable testing, pinned so it won't touch anything else
+  Your <code>/etc/apt/sources.list</code> already has a commented-out testing line.
+  Turn it on and add the same components as your stable line:
+<pre bash>
+  sudo sed -i \
+    's|^# deb https://deb.debian.org/debian testing main$|deb https://deb.debian.org/debian testing main contrib non-free non-free-firmware|' \
+    /etc/apt/sources.list
+</pre>
+  <code>/etc/apt/sources.list</code>:
+<pre debsources>
+  deb https://deb.debian.org/debian testing main contrib non-free non-free-firmware
+</pre>
+  Now add a pin file so testing (and unstable, added preemptively) sit
+  below stable's default priority (500).
+  This means apt upgrade/apt full-upgrade will never silently pull from them —
+  only an explicit -t testing request will:
+<pre bash>
+  sudo tee /etc/apt/preferences.d/99-pin-testing-unstable &gt;/dev/null &lt;&lt;'EOF'
+  Package: *
+  Pin: release a=testing
+  Pin-Priority: 100
+
+  Package: *
+  Pin: release a=unstable
+  Pin-Priority: 50
+  EOF
+
+  sudo apt update
+</pre>
+
+<li>
+Check whether testing actually has vim 9.2
+  <code>apt-cache madison vim</code>
+  This lists every version apt can see across all configured suites.
+  If testing shows a 9.2.x build, you're set.
+  If it's still 9.1.x there, you'll need unstable too:
+<pre bash>
+  echo 'deb https://deb.debian.org/debian unstable main contrib non-free non-free-firmware' \
+    | sudo tee /etc/apt/sources.list.d/unstable.list
+  sudo apt update
+  apt-cache madison vim
+</pre>
+
+<li>
+Install explicitly from the suite that has it
+<pre bash>
+  sudo apt install -t testing vim
+  # or, if you needed unstable:
+  sudo apt install -t unstable vim
+</pre>
+  If apt reports unmet dependencies (vim 9.2 wanting a newer libc6/libtinfo6/etc. that's pinned away),
+  preview first with <code>apt-get install -t testing vim -s</code> (simulate, no changes)
+  before deciding whether to pull specific deps from testing too — avoid blanket-upgrading.
+
+<li>
+Lock it in place
+<pre bash>
+  apt-cache policy vim        # confirm installed version
+  sudo apt-mark hold vim      # optional: stops it moving during future apt upgrade/full-upgrade
+</pre>
+
+<li>
+To back out later
+<pre bash>
+  sudo apt-mark unhold vim
+  sudo apt install vim=2:9.1.1230-2   # or whatever stable's current version is then
+  sudo rm /etc/apt/preferences.d/99-pin-testing-unstable /etc/apt/sources.list.d/unstable.list
+  sudo sed -i 's|^deb https://deb.debian.org/debian testing main.*|# deb https://deb.debian.org/debian testing main|' /etc/apt/sources.list
+  sudo apt update
+</pre>
+
+</ol>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-08-15</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-08-15.html</link>
+  <guid isPermaLink="false">2026-08-15</guid>
+  <description><![CDATA[
+<div id="Journal 2026-08-15"><h1 id="Journal 2026-08-15" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15">Journal 2026-08-15</a></h1></div>
+
+<div id="Journal 2026-08-15-Beef and Bean Chili"><h2 id="Beef and Bean Chili" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15-Beef%20and%20Bean%20Chili">Beef and Bean Chili</a></h2></div>
+<p>
+<span id="Journal 2026-08-15-Beef and Bean Chili-chili"></span><span class="tag" id="chili">chili</span> <span id="Journal 2026-08-15-Beef and Bean Chili-beans"></span><span class="tag" id="beans">beans</span> <span id="Journal 2026-08-15-Beef and Bean Chili-ancho"></span><span class="tag" id="ancho">ancho</span> <span id="Journal 2026-08-15-Beef and Bean Chili-cascabel"></span><span class="tag" id="cascabel">cascabel</span> <span id="Journal 2026-08-15-Beef and Bean Chili-guajillo"></span><span class="tag" id="guajillo">guajillo</span> <span id="Journal 2026-08-15-Beef and Bean Chili-morita"></span><span class="tag" id="morita">morita</span> <span id="Journal 2026-08-15-Beef and Bean Chili-beef"></span><span class="tag" id="beef">beef</span>
+</p>
+
+<div id="Journal 2026-08-15-Beef and Bean Chili-Chile Purée"><h3 id="Chile Purée" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15-Beef%20and%20Bean%20Chili-Chile%20Pur%C3%A9e">Chile Purée</a></h3></div>
+
+<ul>
+<li>
+Stemmed and seeded:
+
+<ul>
+<li>
+12 dried guajillo chiles,
+
+<li>
+8 dried ancho chiles
+
+<li>
+12 dried cascabel chiles
+
+<li>
+8 dried morita chiles
+
+</ul>
+<li>
+8 cups hot water for soaking
+
+<li>
+1 tsp cloves
+
+<li>
+3 Tb ground cumin
+
+<li>
+2 Tb Mexican oregano
+
+<li>
+2 tsp black pepper, whole or freshly ground
+
+<li>
+16 cloves garlic, minced (1 Tb + 1 tsp granulated)
+
+<li>
+4 tsp salt, plus more to taste
+
+</ul>
+<div id="Journal 2026-08-15-Beef and Bean Chili-Chili Base"><h3 id="Chili Base" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15-Beef%20and%20Bean%20Chili-Chili%20Base">Chili Base</a></h3></div>
+
+<ul>
+<li>
+8 lb ground beef (80/20)
+
+<ul>
+<li>
+4 tsp baking soda dissolved in 4 Tb water
+
+</ul>
+<li>
+4 large yellow onions, diced
+
+<li>
+4 green bell peppers, diced
+
+<li>
+8 tbsp (½ cup) tomato paste
+
+<li>
+8 cans (14.5 oz each) crushed tomatoes
+
+<li>
+8 cups beef broth (substitute 2 cups beer)
+
+<li>
+4 tbsp brown sugar or piloncillo (optional)
+
+<li>
+2 Tb bacon drippings or oil per pound of ground beef, as needed.
+
+<li>
+4 tbsp Worcestershire sauce
+
+<li>
+4 tbsp unsweetened cocoa powder
+
+</ul>
+<div id="Journal 2026-08-15-Beef and Bean Chili-Beans"><h3 id="Beans" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15-Beef%20and%20Bean%20Chili-Beans">Beans</a></h3></div>
+
+<p>
+4 lb dried beans prepared per <a href="https://jfishe.github.io/vimwiki/Beans.html#Instant%20Pot%20Dried%20Beans">Instant Pot Dried Beans</a>.
+</p>
+
+<div id="Journal 2026-08-15-Beef and Bean Chili-Directions"><h3 id="Directions" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-15.html#Journal%202026-08-15-Beef%20and%20Bean%20Chili-Directions">Directions</a></h3></div>
+
+<ol>
+<li>
+Warm griddle to medium heat.
+
+<li>
+Roast unpeeled garlic until soft, about 15 minutes.
+
+<li>
+Cool, peel and roughly chop.
+
+<li>
+For whole chiles, remove chile stems, split and shake out seeds.
+
+<li>
+Toast both sides by pressing with a spatula on a medium griddle,
+   avoid scorching.
+
+<ol>
+<li>
+Rehydrate with water for 30 minutes
+
+<li>
+Discard water
+
+</ol>
+<li>
+Grind any whole spices
+
+<li>
+Puree chiles and spices with minimal amount of broth.
+
+<li>
+Strain out any remaining skins or seeds.
+
+<li>
+Season with salt.
+
+<li>
+Warm stock pot to medium-high and heat drippings.
+
+<li>
+Mix the baking soda solution thoroughly into the raw beef.
+
+<li>
+Rest for 15 minutes.
+
+<li>
+Brown the beef in batches with onions.
+
+<li>
+Add peppers and cook until softened.
+
+<li>
+Drain excess fat.
+
+<li>
+Stir in and cook chile purée to temper raw flavor.
+
+<li>
+Add beans, Worcestershire, broth, beer, and tomatoes.
+
+<li>
+Simmer gently for 1–2 hours.
+
+<li>
+Add dark chocolate
+
+<li>
+Add sugar and salt to taste.
+
+</ol>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+ <item>
+  <title>Journal 2026-08-06</title>
+  <link>https://jfishe.github.io/vimwiki/diary/2026-08-06.html</link>
+  <guid isPermaLink="false">2026-08-06</guid>
+  <description><![CDATA[
+<div id="Journal 2026-08-06"><h1 id="Journal 2026-08-06" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-06.html#Journal%202026-08-06">Journal 2026-08-06</a></h1></div>
+
+<div id="Journal 2026-08-06-Security Audit for Personal Vimwiki Site"><h2 id="Security Audit for Personal Vimwiki Site" class="header"><a href="https://jfishe.github.io/vimwiki/diary/2026-08-06.html#Journal%202026-08-06-Security%20Audit%20for%20Personal%20Vimwiki%20Site">Security Audit for Personal Vimwiki Site</a></h2></div>
+<p>
+<span id="Journal 2026-08-06-Security Audit for Personal Vimwiki Site-security"></span><span class="tag" id="security">security</span> <span id="Journal 2026-08-06-Security Audit for Personal Vimwiki Site-supply-chain"></span><span class="tag" id="supply-chain">supply-chain</span> <span id="Journal 2026-08-06-Security Audit for Personal Vimwiki Site-privacy-exposure"></span><span class="tag" id="privacy-exposure">privacy-exposure</span> <span id="Journal 2026-08-06-Security Audit for Personal Vimwiki Site-info-disclosure"></span><span class="tag" id="info-disclosure">info-disclosure</span>
+</p>
+
+<ul>
+<li>
+privacy-exposure:
+
+<ul>
+<li>
+Avoid email address on public site.
+
+<li>
+No robots.txt or noindex meta so diary is indexible.
+
+<li>
+Avoid personalized URLs.
+
+</ul>
+<li>
+info-disclosure:
+
+<ul>
+<li>
+Avoid exposing local file system paths.
+
+<li>
+Avoid exposing internal LAN host name.
+
+</ul>
+</ul>
+]]></description>
+  <pubDate>Fri, 27 Nov 2026 11:13:31 -0800</pubDate>
+ </item>
+</channel>
+</rss>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Include required JS files -->
+    <script
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+      integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="
+      crossorigin="anonymous"
+    ></script>
+    <!-- <script type="text/javascript" src="../MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script> -->
+    <link rel="Stylesheet" type="text/css" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css"
+      integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g=="
+      crossorigin="anonymous"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="RSS"
+      href="rss.xml"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>"
+    />
+    <title>README</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com 'sha256-B6k1+FIOIc5pD1GV7X6Hf+Y4864uul3QKyZd20iR9oI='; style-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; img-src 'self' data:; font-src https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self';"
+    />
+  </head>
+  <body>
+    <a href="index.html">Index</a> |
+    <a href="diary/diary.html">Diary</a>
+    <hr>
+    <div class="content">
+<ul>
+<li>
+Home Vimwiki Installation
+
+</ul>
+<p>
+[<code>vimfiles/vimfiles/plugin/vimwiki.vim</code>]
+configuration defines Vimwiki configuration.
+</p>
+
+<ul>
+<li>
+Editor and shell setup:
+
+<ul>
+<li>
+Windows [vimfiles]
+
+<li>
+Linux [dotfiles]
+
+</ul>
+</ul>
+<p>
+## Tool Installation
+</p>
+
+<p>
+Install [uv], then the command-line tools:
+</p>
+
+<p>
+```bash
+uv tool install vimwiki-cli # <a href="https://github.com/sstallion/vimwiki-cli">https://github.com/sstallion/vimwiki-cli</a>
+uv tool install ghp-import
+uv tool install prek
+```
+</p>
+
+<p>
+<code>uv</code> must be on <code>PATH</code>: <code>.pre_commit_hooks/encode-html-anchors.py</code> runs via
+<code>uv run --script</code>.
+<code>prek</code> lints the hook scripts at pre-commit:
+<code>ruff</code> (check with <code>--fix</code>, and format; settings in <code>ruff.toml</code>)
+for Python and
+<code>shellcheck</code> for shell.
+<code>prek</code> installs both itself.
+</p>
+
+<p>
+```bash
+VIMWIKI_PATH="$HOME/vimwiki_home"
+</p>
+
+<p>
+git clone <a href="https://github.com/jfishe/vimwiki.git">https://github.com/jfishe/vimwiki.git</a> "$VIMWIKI_PATH"
+</p>
+
+<p>
+pushd "$VIMWIKI_PATH"
+</p>
+
+<ul>
+<li>
+Install pre-commit and pre-push hooks and update to latest.
+
+</ul>
+<p>
+prek install --install-hooks
+prek update --cooldown-days 7 --freeze
+</p>
+
+<ul>
+<li>
+Count should match vimwiki configuration.
+
+</ul>
+<p>
+git config vimwiki.options '--count=2'
+</p>
+<ul>
+<li>
+Collect .vimwiki_tag in Topic_Index.wiki.
+
+</ul>
+<p>
+git config vimwiki.taglinkspage Topic_Index
+</p>
+<ul>
+<li>
+Append Generate Links to index.wiki.
+
+</ul>
+<p>
+git config vimwiki.linkspage index
+</p>
+
+<p>
+git config vimwiki.generatelinks true
+git config vimwiki.generatediarylinks true
+git config vimwiki.generatetaglinks true
+git config vimwiki.rebuildtags true
+git config vimwiki.allhtml true
+</p>
+
+<ul>
+<li>
+Publish docs/ to GitHub Pages on push.
+
+</ul>
+<p>
+git config ghppages.pathhtml "$VIMWIKI_PATH/docs"
+git config ghppages.push true
+popd
+```
+</p>
+
+<p>
+### Zsh Completion
+</p>
+
+<p>
+```bash
+COMPLETION_PATH=$HOME/.oh-my-zsh/custom/vimwiki.zsh
+</p>
+
+<p>
+env _VIMWIKI_COMPLETE=zsh_source vimwiki &gt;$COMPLETION_PATH
+```
+</p>
+
+<p>
+## Github Pages
+</p>
+
+<p>
+[prek] runs the following hooks from <code>.pre-commit-config.yaml</code> to build and
+publish [Github Pages][]:
+</p>
+
+<ol>
+<li>
+pre-commit: <code>vimwiki-cli</code> rebuilds tags, generates links, and converts the
+   wiki to HTML in <code>docs/</code> (<code>all-html</code>, i.e. <code>:VimwikiAll2HTML</code>).
+
+<li>
+pre-commit: <code>vimwiki-rss</code> runs <code>:VimwikiRss</code> to write the diary feed to
+   <code>docs/rss.xml</code> (gitignored, like the HTML).
+   It forces <code>diary_sort</code> to <code>desc</code>
+   for that run so the feed holds the newest <code>rss_max_items</code> entries,
+   and needs <code>base_url</code> set in <code>g:vimwiki_list</code> for absolute links.
+
+<li>
+pre-commit: <code>encode-html-anchors</code> percent-encodes relative <code>href</code>s in
+   <code>docs/**/*.html</code>. Vimwiki writes anchors with raw spaces, e.g.
+   <code>href="#Generated%20Tags-fzf"</code>, which are not valid URLs and confuse crawlers
+   (see [\#5]). Element <code>id</code>s are
+   unchanged. It also encodes the <code>hrefs</code> in <code>docs/rss.xml</code> and resolves them
+   against each item's <code>&lt;link&gt;</code>, because feed validators reject spaces and
+   readers can't resolve relative links.
+
+<li>
+pre-push: <code>ghp-import</code> publishes <code>docs/</code> to the <code>gh-pages</code> branch.
+
+<li>
+<code>git config ghppages.push true</code> enables publishing; otherwise step 4 is
+  skipped.
+
+<li>
+<code>git config ghppages.pathhtml &lt;absolute path&gt;/docs</code> sets the HTML path.
+  Defaults to <code>$GIT_WORK_TREE/docs</code>.
+
+<li>
+Github page: [John D. Fisher's home wiki]
+
+<li>
+<code>:VimwikiAll2HTML</code> from a Vimwiki buffer also builds <code>docs/</code>, but skips
+  <code>encode-html-anchors</code>; run <code>.pre_commit_hooks/encode-html-anchors.py</code>
+  afterwards to preview the published HTML.
+
+<li>
+Commit and push to deploy.
+
+</ol>
+<p>
+```text
+├── .github
+│   └── workflows
+│       └── zap-baseline.yml
+├── .pre_commit_hooks
+│   ├── encode-html-anchors.py
+│   ├── gh-pages.sh
+│   └── vimwiki-rss.sh
+├── .zap
+│   └── rules.tsv
+├── docs
+│   ├── css
+│   │   └── style.css
+├── templates
+│   ├── default.tpl
+```
+</p>
+
+<p>
+## Security Scan
+</p>
+
+<p>
+<code>.github/workflows/zap-baseline.yml</code> runs a [ZAP baseline scan] of
+&lt;<a href="https://jfishe.github.io/vimwiki/&gt;">https://jfishe.github.io/vimwiki/&gt;</a> every Monday at 06:00 UTC and opens a
+"ZAP Scan Baseline Report" issue. Run it on demand with:
+</p>
+
+<p>
+```bash
+gh workflow run zap-baseline.yml -R jfishe/vimwiki
+```
+</p>
+
+<p>
+<code>.zap/rules.tsv</code> lists suppressed rules and the reason for each, e.g. response
+headers GitHub Pages does not allow repositories to set.
+</p>
+
+<p>
+[<code>vimfiles/vimfiles/plugin/vimwiki.vim</code>]: <a href="https://github.com/jfishe/vimfiles/blob/master/vimfiles/plugin/vimwiki.vim#L92">https://github.com/jfishe/vimfiles/blob/master/vimfiles/plugin/vimwiki.vim#L92</a>
+[vimfiles]: <a href="https://github.com/jfishe/vimfiles">https://github.com/jfishe/vimfiles</a>
+[dotfiles]: <a href="https://github.com/jfishe/dotfiles">https://github.com/jfishe/dotfiles</a>
+[uv]: <a href="https://docs.astral.sh/uv/">https://docs.astral.sh/uv/</a>
+[prek]: <a href="https://github.com/j178/prek">https://github.com/j178/prek</a>
+[Github Pages]: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site">https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site</a>
+[\#5]: <a href="https://github.com/jfishe/vimwiki/issues/5">https://github.com/jfishe/vimwiki/issues/5</a>
+[John D. Fisher's home wiki]: <a href="https://jfishe.github.io/vimwiki/">https://jfishe.github.io/vimwiki/</a>
+[ZAP baseline scan]: <a href="https://github.com/zaproxy/action-baseline">https://github.com/zaproxy/action-baseline</a>
+</p>
+</div>
+    <p><small>Page created on 2026-11-27</small></p>
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"
+      integrity="sha512-bgHRAiTjGrzHzLyKOnpFvaEpGzJet3z4tZnXGjpsCcqOnAH6VGUx9frc5bcIhKTVLEiCO6vEhNAgx5jtLUYrfA=="
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript">
+      document
+        .querySelectorAll("pre")
+        .forEach((block) => hljs.highlightElement(block));
+    </script>
+  </body>
+</html>
