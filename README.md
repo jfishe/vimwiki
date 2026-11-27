@@ -1,15 +1,15 @@
 # Home Vimwiki Installation
 
-[`vimfiles/vimfiles/plugin/vimwiki.vim`](https://github.com/jfishe/vimfiles/blob/master/vimfiles/plugin/vimwiki.vim#L92)
+[`vimfiles/vimfiles/plugin/vimwiki.vim`]
 configuration defines Vimwiki configuration.
 
 - Editor and shell setup:
-  - Windows [vimfiles](https://github.com/jfishe/vimfiles)
-  - Linux [dotfiles](https://github.com/jfishe/dotfiles)
+  - Windows [vimfiles]
+  - Linux [dotfiles]
 
 ## Tool Installation
 
-Install [uv][], then the command-line tools:
+Install [uv], then the command-line tools:
 
 ```bash
 uv tool install vimwiki-cli # https://github.com/sstallion/vimwiki-cli
@@ -65,8 +65,8 @@ env _VIMWIKI_COMPLETE=zsh_source vimwiki >$COMPLETION_PATH
 
 ## Github Pages
 
-[prek][] runs the following hooks from `.pre-commit-config.yaml` to build and
-publish [Github Pages][gh-pages]:
+[prek] runs the following hooks from `.pre-commit-config.yaml` to build and
+publish [Github Pages][]:
 
 1. pre-commit: `vimwiki-cli` rebuilds tags, generates links, and converts the
    wiki to HTML in `docs/` (`all-html`, i.e. `:VimwikiAll2HTML`).
@@ -78,8 +78,8 @@ publish [Github Pages][gh-pages]:
 3. pre-commit: `encode-html-anchors` percent-encodes relative `href`s in
    `docs/**/*.html`. Vimwiki writes anchors with raw spaces, e.g.
    `href="#Generated Tags-fzf"`, which are not valid URLs and confuse crawlers
-   (see [#5](https://github.com/jfishe/vimwiki/issues/5)). Element `id`s are
-   unchanged. It also encodes the hrefs in `docs/rss.xml` and resolves them
+   (see [\#5]). Element `id`s are
+   unchanged. It also encodes the `hrefs` in `docs/rss.xml` and resolves them
    against each item's `<link>`, because feed validators reject spaces and
    readers can't resolve relative links.
 4. pre-push: `ghp-import` publishes `docs/` to the `gh-pages` branch.
@@ -88,7 +88,7 @@ publish [Github Pages][gh-pages]:
   skipped.
 - `git config ghppages.pathhtml <absolute path>/docs` sets the HTML path.
   Defaults to `$GIT_WORK_TREE/docs`.
-- Github page: [John D. Fisher's home wiki](https://jfishe.github.io/vimwiki/)
+- Github page: [John D. Fisher's home wiki]
 - `:VimwikiAll2HTML` from a Vimwiki buffer also builds `docs/`, but skips
   `encode-html-anchors`; run `.pre_commit_hooks/encode-html-anchors.py`
   afterwards to preview the published HTML.
@@ -113,7 +113,7 @@ publish [Github Pages][gh-pages]:
 
 ## Security Scan
 
-`.github/workflows/zap-baseline.yml` runs a [ZAP baseline scan][zap] of
+`.github/workflows/zap-baseline.yml` runs a [ZAP baseline scan] of
 <https://jfishe.github.io/vimwiki/> every Monday at 06:00 UTC and opens a
 "ZAP Scan Baseline Report" issue. Run it on demand with:
 
@@ -124,7 +124,12 @@ gh workflow run zap-baseline.yml -R jfishe/vimwiki
 `.zap/rules.tsv` lists suppressed rules and the reason for each, e.g. response
 headers GitHub Pages does not allow repositories to set.
 
-[uv]: <https://docs.astral.sh/uv/>
-[prek]: <https://github.com/j178/prek>
-[gh-pages]: <https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site>
-[zap]: <https://github.com/zaproxy/action-baseline>
+[`vimfiles/vimfiles/plugin/vimwiki.vim`]: https://github.com/jfishe/vimfiles/blob/master/vimfiles/plugin/vimwiki.vim#L92
+[vimfiles]: https://github.com/jfishe/vimfiles
+[dotfiles]: https://github.com/jfishe/dotfiles
+[uv]: https://docs.astral.sh/uv/
+[prek]: https://github.com/j178/prek
+[Github Pages]: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+[\#5]: https://github.com/jfishe/vimwiki/issues/5
+[John D. Fisher's home wiki]: https://jfishe.github.io/vimwiki/
+[ZAP baseline scan]: https://github.com/zaproxy/action-baseline
