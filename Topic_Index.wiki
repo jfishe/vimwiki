@@ -277,6 +277,7 @@
 
 === cat ===
 - [[Sisal_Rope#Cat Scratching Pole Sisal Rope Replacement]]
+- [[diary/2026-11-27#Journal 2026-11-27#Feral Cat House]]
 
 === chai ===
 - [[Drinks#Drink Recipes#Tea#Karak Chai]]
@@ -492,12 +493,18 @@
 === health ===
 - [[Health_Fitness#Health and Fitness]]
 
+=== heater ===
+- [[diary/2026-11-27#Journal 2026-11-27#Feral Cat House]]
+
 === herb ===
 - [[diary/2026-10-17#Journal 2026-10-17#French Apple and Herb Roasted Turkey with Spiced Apple Cider]]
 
 === hot_sauce ===
 - [[cooking#Cooking#Hot Sauce and BBQ Sauce]]
 - [[diary/2026-09-25#Journal 2026-09-25#Recovering Cholula Hot Sauce]]
+
+=== house ===
+- [[diary/2026-11-27#Journal 2026-11-27#Feral Cat House]]
 
 === info-disclosure ===
 - [[diary/2026-08-06#Journal 2026-08-06#Security Audit for Personal Vimwiki Site]]
