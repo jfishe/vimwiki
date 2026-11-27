@@ -1,6 +1,6 @@
 # Home Vimwiki Installation
 
-[`vimfiles/vimfiles/plugin/vimwiki.vim`](https://github.com/jfishe/vimfiles/blob/e23c225af4869c0ab8c85ec223a7881d01b8ca11/vimfiles/plugin/vimwiki.vim#L80)
+[`vimfiles/vimfiles/plugin/vimwiki.vim`](https://github.com/jfishe/vimfiles/blob/master/vimfiles/plugin/vimwiki.vim#L92)
 configuration defines Vimwiki configuration.
 
 - Editor and shell setup:
@@ -19,6 +19,11 @@ uv tool install prek
 
 `uv` must be on `PATH`: `.pre_commit_hooks/encode-html-anchors.py` runs via
 `uv run --script`.
+`prek` lints the hook scripts at pre-commit:
+`ruff` (check with `--fix`, and format; settings in `ruff.toml`)
+for Python and
+`shellcheck` for shell.
+`prek` installs both itself.
 
 ```bash
 VIMWIKI_PATH="$HOME/vimwiki_home"
@@ -29,7 +34,7 @@ pushd "$VIMWIKI_PATH"
 
 # Install pre-commit and pre-push hooks and update to latest.
 prek install --install-hooks
-prek auto-update
+prek update --cooldown-days 7 --freeze
 
 # Count should match vimwiki configuration.
 git config vimwiki.options '--count=2'
@@ -65,14 +70,19 @@ publish [Github Pages][gh-pages]:
 
 1. pre-commit: `vimwiki-cli` rebuilds tags, generates links, and converts the
    wiki to HTML in `docs/` (`all-html`, i.e. `:VimwikiAll2HTML`).
-2. pre-commit: `encode-html-anchors` percent-encodes relative `href`s in
+2. pre-commit: `vimwiki-rss` runs `:VimwikiRss` to write the diary feed to
+   `docs/rss.xml` (gitignored, like the HTML).
+   It forces `diary_sort` to `desc`
+   for that run so the feed holds the newest `rss_max_items` entries,
+   and needs `base_url` set in `g:vimwiki_list` for absolute links.
+3. pre-commit: `encode-html-anchors` percent-encodes relative `href`s in
    `docs/**/*.html`. Vimwiki writes anchors with raw spaces, e.g.
    `href="#Generated Tags-fzf"`, which are not valid URLs and confuse crawlers
    (see [#5](https://github.com/jfishe/vimwiki/issues/5)). Element `id`s are
    unchanged.
-3. pre-push: `ghp-import` publishes `docs/` to the `gh-pages` branch.
+4. pre-push: `ghp-import` publishes `docs/` to the `gh-pages` branch.
 
-- `git config ghppages.push true` enables publishing; otherwise step 3 is
+- `git config ghppages.push true` enables publishing; otherwise step 4 is
   skipped.
 - `git config ghppages.pathhtml <absolute path>/docs` sets the HTML path.
   Defaults to `$GIT_WORK_TREE/docs`.
@@ -88,7 +98,8 @@ publish [Github Pages][gh-pages]:
 │       └── zap-baseline.yml
 ├── .pre_commit_hooks
 │   ├── encode-html-anchors.py
-│   └── gh-pages.sh
+│   ├── gh-pages.sh
+│   └── vimwiki-rss.sh
 ├── .zap
 │   └── rules.tsv
 ├── docs

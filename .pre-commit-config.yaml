@@ -6,7 +6,7 @@ default_install_hook_types:
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c  # frozen: v6.0.0
     hooks:
       - id: check-added-large-files
       - id: check-merge-conflict
@@ -15,19 +15,30 @@ repos:
       - id: mixed-line-ending
       - id: trailing-whitespace
   - repo: https://github.com/sirosen/texthooks
-    rev: 0.7.1
+    rev: 18040afd19e75f525c1d42bc64a5805982f1c9d0  # frozen: 1.0.0
     hooks:
       - id: fix-smartquotes
       - id: fix-ligatures
       - id: fix-spaces
   - repo: https://github.com/codespell-project/codespell
-    rev: v2.4.2
+    rev: 57b21406f092110c18776e39b0bda50d37c945c8  # frozen: v2.4.3
     hooks:
       - id: codespell
         # args:
         #   - "--write-changes"
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+    hooks:
+      - id: ruff-check
+        args:
+          - "--fix"
+      - id: ruff-format
+  - repo: https://github.com/shellcheck-py/shellcheck-py
+    rev: a6564f5d57444e123433a5c9af733e3975c77229  # frozen: v0.11.0.1-1
+    hooks:
+      - id: shellcheck
   - repo: https://github.com/sstallion/vimwiki-cli
-    rev: v1.2.0
+    rev: d4246f062423b52eeb1b06df7eb82d2b73c75b57  # frozen: v1.2.0
     hooks:
       - id: vimwiki-cli
         stages:
@@ -36,6 +47,15 @@ repos:
         files: \.wiki$
   - repo: local
     hooks:
+      - id: vimwiki-rss
+        name: Generate diary RSS feed
+        language: unsupported_script
+        entry: .pre_commit_hooks/vimwiki-rss.sh
+        stages:
+          - pre-commit
+        files: \.wiki$
+        pass_filenames: false
+        require_serial: true
       - id: encode-html-anchors
         name: Percent-encode HTML href fragments
         language: unsupported_script
