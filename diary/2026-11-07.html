@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Include required JS files -->
+    <script
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+      integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="
+      crossorigin="anonymous"
+    ></script>
+    <!-- <script type="text/javascript" src="../../MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script> -->
+    <link rel="Stylesheet" type="text/css" href="../css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css"
+      integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g=="
+      crossorigin="anonymous"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="RSS"
+      href="../rss.xml"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>"
+    />
+    <title>2026-11-07</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com 'sha256-B6k1+FIOIc5pD1GV7X6Hf+Y4864uul3QKyZd20iR9oI='; style-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; img-src 'self' data:; font-src https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self';"
+    />
+  </head>
+  <body>
+    <a href="../index.html">Index</a> |
+    <a href="../diary/diary.html">Diary</a>
+    <hr>
+    <div class="content">
+<div id="Journal 2026-11-07"><h1 id="Journal 2026-11-07" class="header"><a href="#Journal%202026-11-07">Journal 2026-11-07</a></h1></div>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications"><h2 id="Consistent Color Scheme for Windows, WSL and Applications" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications">Consistent Color Scheme for Windows, WSL and Applications</a></h2></div>
+<p>
+<span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-neovim"></span><span class="tag" id="neovim">neovim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-WindowsTerminal"></span><span class="tag" id="WindowsTerminal">WindowsTerminal</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-dircolors"></span><span class="tag" id="dircolors">dircolors</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-LS_COLORS"></span><span class="tag" id="LS_COLORS">LS_COLORS</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-tinty"></span><span class="tag" id="tinty">tinty</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-psreadline"></span><span class="tag" id="psreadline">psreadline</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-delta"></span><span class="tag" id="delta">delta</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-taskwarrior"></span><span class="tag" id="taskwarrior">taskwarrior</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-bat"></span><span class="tag" id="bat">bat</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-less"></span><span class="tag" id="less">less</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-claude-code"></span><span class="tag" id="claude-code">claude-code</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-ConPTY"></span><span class="tag" id="ConPTY">ConPTY</span>
+</p>
+
+<p>
+Follow-up to <a href="2026-10-03.html">2026-10-03 Consistent Color Scheme</a>:
+one <a href="https://github.com/tinted-theming/tinty">tinty</a> scheme drives
+Windows Terminal, <code>zsh</code>, <code>pwsh</code>, <code>dircolors</code>, PSReadLine, <code>delta</code>,
+Taskwarrior and Claude Code from WSL.
+</p>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Default Configuration"><h3 id="Default Configuration" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Default%20Configuration">Default Configuration</a></h3></div>
+
+<ul>
+<li>
+Start with stock <code>tinted-shell</code> in <a href="https://github.com/jfishe/dotfiles">jfishe/dotfiles</a>.
+
+<li>
+Set the default ring
+  to <code>tinted8-solarized8-dark</code> and <code>tinted8-solarized8-light</code>.
+
+<li>
+<code>zshrc</code> integration:
+
+<ul>
+<li>
+Remove <code>zsh-dircolors-solarized</code> submodule.
+    <code>_tinty_dircolors</code> processes <code>~/.dircolors</code> and
+    sets completion <code>list-colors</code>.
+    A <code>tinty()</code> wrapper re-runs it after <code>apply</code>, <code>cycle</code> or <code>init</code>.
+
+<li>
+Shell start sources the applied tinted-shell script,
+    <code>~/.local/share/tinted-theming/tinty/tinted-shell-scripts-file.sh</code>,
+    instead of running <code>tinty init</code>.
+    <code>init</code> re-renders the extras schemes and
+    re-runs every hook (~0.45 s).
+    <code>tinty apply</code> rebuilds the script.
+
+<li>
+Vim/Neovim <code>:terminal</code> answers tinted-shell's OSC 10/11 queries,
+    which echo as garbage.
+    Skip sourcing it when <code>\(VIM_TERMINAL</code> or <code>\)NVIM</code> is set.
+
+<li>
+<code>less</code> status line and search matches use reverse video,
+    so they stay readable on any scheme.
+    Dropped the oh-my-zsh <code>colorize</code> plugin.
+<pre zsh>
+less_termcap[so]=$'\e[7m'   # standout on:  SGR 7, reverse video
+less_termcap[se]=$'\e[27m'  # standout off: SGR 27, reverse off only
+</pre>
+
+</ul>
+<li>
+<code>~/.config/bat/config</code> sets <code>--theme="ansi"</code>,
+  so <code>bat</code> uses the terminal palette,
+  like delta's <code>syntax-theme = ansi</code>.
+
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Schemes: tinted-colortemplate"><h3 id="Schemes: tinted-colortemplate" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Schemes:%20tinted-colortemplate">Schemes: tinted-colortemplate</a></h3></div>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-colortemplate">jfishe/tinted-colortemplate</a>
+  <code>colortemplate2tinty</code> converts
+  <a href="https://codeberg.org/lifepillar/vim-colortemplate">vim-colortemplate</a>
+  sources into tinted8, base24 and base16 schemes,
+  so everything else matches the hand-tuned Vim color scheme.
+
+<li>
+First source: <code>vim-solarized8</code>.
+  Variants <code>solarized8</code>, <code>-flat</code>, <code>-high</code>, <code>-low</code>, each in dark and light.
+
+<li>
+Names are <code>&lt;system&gt;-&lt;variant&gt;-&lt;background&gt;</code>,
+  e.g. <code>tinted8-solarized8-dark</code>.
+
+<li>
+Published as a <code>[[schemes.extras]]</code> repository.
+  This needs tinty 0.35.0 or later.
+  Older tinty needs symlinks into
+  <code>$(tinty config --data-dir-path)/custom-schemes/&lt;system&gt;</code>.
+
+<li>
+Included:
+
+<ul>
+<li>
+<code>vim-wwdc16-theme</code>
+
+<li>
+<code>vim-wwdc17-theme</code>
+
+<li>
+<code>vim-gruvbox8</code>
+
+<li>
+<code>vim-solarized8</code>
+<pre toml>
+[[schemes.extras]]
+name = "tinted-colortemplate"
+path = "https://github.com/jfishe/tinted-colortemplate"
+</pre>
+
+</ul>
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Themes: Remote tinty Templates"><h3 id="Themes: Remote tinty Templates" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Themes:%20Remote%20tinty%20Templates">Themes: Remote tinty Templates</a></h3></div>
+
+<p>
+Each repo became a remote tinty <code>[[items]]</code> template.
+All support base16, base24 and tinted8.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>
+Repo
+</th>
+<th>
+Output
+</th>
+<th>
+Hook
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+tinted-dircolors
+</td>
+<td>
+<code>~/.dircolors</code>, <code>$USERPROFILE/.dircolors</code>
+</td>
+<td>
+<code>cp</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-psreadline
+</td>
+<td>
+<code>$USERPROFILE/.config/tinted-theming/Profile.Tinty.ps1</code>
+</td>
+<td>
+<code>cp</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-windows-terminal
+</td>
+<td>
+Windows Terminal <code>settings.json</code>
+</td>
+<td>
+<code>apply-scheme.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-delta
+</td>
+<td>
+<code>~/.config/delta/tinty.gitconfig</code> (both OSes)
+</td>
+<td>
+<code>apply-delta.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-taskwarrior
+</td>
+<td>
+tinty <code>tinted-taskwarrior-taskwarrior-file.theme</code>
+</td>
+<td>
+<code>quantize.py</code>
+</td>
+</tr>
+<tr>
+<td>
+tinted-claude-code
+</td>
+<td>
+<code>~/.claude/themes/tinty.json</code> (both OSes)
+</td>
+<td>
+<code>node</code>
+</td>
+</tr>
+</tbody>
+</table>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-dircolors">jfishe/tinted-dircolors</a>
+
+<li>
+<a href="https://github.com/jfishe/tinted-psreadline">jfishe/tinted-psreadline</a>
+
+<ul>
+<li>
+One fixed path shared by PowerShell Core <code>pwsh</code> and
+    Windows PowerShell <code>powershell</code> 5.1.
+
+<li>
+Tokens drawn in the default foreground keep <code>\e[39m</code>, so they follow the
+    Windows Terminal scheme.
+<table class='center'>
+<thead>
+<tr>
+<th>
+Sequence
+</th>
+<th>
+Meaning
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<code>\e[38;2;R;G;Bm</code>
+</td>
+<td>
+foreground set to an exact 24-bit RGB color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[39m</code>
+</td>
+<td>
+default foreground color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[49m</code>
+</td>
+<td>
+default background color
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[7m</code>
+</td>
+<td>
+reverse video (<code>ListPredictionSelected</code>)
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[27m</code>
+</td>
+<td>
+reverse video off, other attributes kept
+</td>
+</tr>
+<tr>
+<td>
+<code>\e[0m</code>
+</td>
+<td>
+reset all attributes
+</td>
+</tr>
+</tbody>
+</table>
+
+</ul>
+<li>
+<a href="https://learn.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#text-formatting">Microsoft Console Virtual Terminal Sequences: Text Formatting</a>
+  is the official list of sequences <code>conhost</code> supports;
+  anything missing is a candidate for being mangled.
+
+<li>
+<a href="https://invisible-island.net/xterm/ctlseqs/ctlseqs.html">XTerm Control Sequences</a>
+  (search "Character Attributes (SGR)").
+
+<li>
+The ITU <a href="https://www.itu.int/rec/dologin_pub.asp?lang=e&amp;id=T-REC-T.416-199303-I!!PDF-E&amp;type=items">T.416 Information technology - Open Document Architecture (ODA) and interchange format: Character content architectures</a>,
+  uses colon ":" as the separator character instead.
+  According to
+  <a href="https://github.com/microsoft/terminal/issues/17426">WT Issue #17426</a>
+  Windows Terminal has mixed behavior with various escape codes.
+
+</ul>
+<dl>
+<dt>SGR</dt>
+<dd><a href="https://en.wikipedia.org/wiki/ANSI_escape_code#SGR">Select Graphic Rendition</a></dd>
+<dd>ANSI escape sequences of the form <code>ESC[&lt;params&gt;m</code> that control text styling—such as colors, bold, italic, underline, and more—using numeric parameters like 0 (reset), 1 (bold), 31 (red), and <code>38;2;r;g;b</code> (24‑bit color).</dd>
+</dl>
+
+<ul>
+<li>
+<a href="https://github.com/jfishe/tinted-windows-terminal">jfishe/tinted-windows-terminal</a>
+
+<ul>
+<li>
+finds <code>settings.json</code> through <code>$USERPROFILE</code>.
+
+</ul>
+<li>
+<a href="https://github.com/jfishe/tinted-delta">jfishe/tinted-delta</a>
+
+<ul>
+<li>
+Sets <code>dark</code>/<code>light</code> from the scheme variant, so delta does not guess.
+
+<li>
+<code>syntax-theme = ansi</code>. The <code>base16</code> theme draws plain text in ANSI 7,
+    which is unreadable on light tinted8 schemes.
+
+<li>
+<code>true-color = always</code>, because <code>COLORTERM</code> is often unset in WSL.
+
+<li>
+Added/removed lines blend the scheme background 20% (line) and 40%
+    (changed words) toward green/red. The blend backs off to keep the
+    foreground readable and changed words distinct.
+
+</ul>
+<li>
+<a href="https://github.com/jfishe/tinted-taskwarrior">jfishe/tinted-taskwarrior</a>
+
+<ul>
+<li>
+Each built file is an <code>include</code>-able taskrc color theme.
+
+<li>
+Taskwarrior accepts at most 256 colors. <code>quantize.py</code> maps each
+    <code>hex:RRGGBB</code> token to the nearest (CIEDE2000) xterm-256 cube or gray entry,
+    skipping 16-21, which tinted-shell redefines.
+
+<li>
+As the hook it quantizes themes tinty renders at apply time
+    (extras and generated schemes).
+
+<li>
+Use it from a taskrc. A missing include file is fatal,
+    so apply a scheme first:
+    <code>include ~/.local/share/tinted-theming/tinty/tinted-taskwarrior-taskwarrior-file.theme</code>
+
+<li>
+<code>install.sh</code> adds <code>python3-six</code>, which taskwiki requires.
+
+</ul>
+<li>
+<a href="https://github.com/tinted-theming/tinted-claude-code">tinted-theming/tinted-claude-code</a>
+  (upstream)
+
+<ul>
+<li>
+Each theme is a <code>node</code> script that prints the Claude Code theme JSON.
+
+<li>
+The hook writes it to a <code>mktemp</code> file, then copies it to
+    <code>.claude/themes/tinty.json</code> under <code>\(HOME</code> and <code>\)USERPROFILE</code>.
+
+<li>
+<code>~/.config/tinted-theming/tinty/claude-selection.mjs</code>
+    cleans up the theme before the hook installs it,
+    because themes do not support <code>selectionFg</code>.
+    If the selection contrast is below 3:1,
+    it blends the accent blue into the background <code>selectionBg</code>
+    to make a new selection color.
+    If a scheme's selection is already readable,
+    the script leaves it alone.
+
+</ul>
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Integration with dotfiles and chezmoi"><h3 id="Integration with dotfiles and chezmoi" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Integration%20with%20dotfiles%20and%20chezmoi">Integration with dotfiles and chezmoi</a></h3></div>
+
+<ul>
+<li>
+WSL, <a href="https://github.com/jfishe/dotfiles">jfishe/dotfiles</a>.
+  Add <code>~/.dotfiles/config/tinted-theming/tinty/config.toml</code>.
+  In plain Linux <code>$USERPROFILE</code> is unset, so the Windows copy is skipped.
+<pre toml>
+[[items]]
+name = "tinted-dircolors"
+path = "https://github.com/jfishe/tinted-dircolors"
+themes-dir = "dircolors"
+hook = "for d in \"$HOME\" ${USERPROFILE:+\"$USERPROFILE\"}; do cp -f %f \"$d/.dircolors\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-psreadline"
+path = "https://github.com/jfishe/tinted-psreadline"
+themes-dir = "psreadline"
+hook = "for d in ${USERPROFILE:+\"$USERPROFILE/.config/tinted-theming\"}; do mkdir -p \"$d\" &amp;&amp; cp -f %f \"$d/Profile.Tinty.ps1\"; done"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-delta"
+path = "https://github.com/jfishe/tinted-delta"
+themes-dir = "delta"
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-delta/apply-delta.py %f ~/.config/delta/tinty.gitconfig ${USERPROFILE:+\"$USERPROFILE/.config/delta/tinty.gitconfig\"}"
+supported-systems = ["base16", "base24", "tinted8"]
+
+[[items]]
+name = "tinted-taskwarrior"
+path = "https://github.com/jfishe/tinted-taskwarrior"
+themes-dir = "taskwarrior"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = "python3 -I ~/.local/share/tinted-theming/tinty/repos/tinted-taskwarrior/quantize.py %f"
+
+[[items]]
+name = "tinted-claude-code"
+path = "https://github.com/tinted-theming/tinted-claude-code"
+themes-dir = "scripts"
+theme-file-extension = ".js"
+supported-systems = ["base16", "base24", "tinted8"]
+hook = """
+  # Never use single quotes in this hook: the global shell setting wraps it in them.
+  tmpfile=$(mktemp -p "${TMPDIR:-/tmp}" --suffix .json) &amp;&amp;
+  node "$TINTY_THEME_FILE_PATH" &gt; "$tmpfile" &amp;&amp;
+  for d in "$HOME" ${USERPROFILE:+"$USERPROFILE"}
+  do
+    mkdir -p "$d/.claude/themes" &amp;&amp;
+    cp -f "$tmpfile" "$d/.claude/themes/tinty.json"
+  done
+  rm -f "$tmpfile"
+  """
+</pre>
+
+<li>
+Windows, <a href="https://github.com/jfishe/dotfiles-chezmoi">jfishe/dotfiles-chezmoi</a>
+  commits a snapshot of the tinty output, so Windows profiles load without
+  tinty.
+
+<li>
+<a href="https://github.com/jfishe/WindowsPowerShell">jfishe/WindowsPowerShell</a> and
+  <a href="https://github.com/jfishe/PowerShell">jfishe/PowerShell</a> profiles,
+  <code>$global:__TintyFiles</code>, track the time stamps
+  of <code>Profile.Tinty.ps1</code> and <code>~\.dircolors</code>.
+  The prompt reloads them when they change,
+  so <code>tinty apply</code> in WSL recolors open PowerShell sessions.
+
+</ul>
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Data Flow"><h3 id="Data Flow" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Data%20Flow">Data Flow</a></h3></div>
+
+<p>
+<code>tinty apply $(tinty list | fzf)</code>
+</p>
+
+<pre text>
+  ├─ tinted-shell             → terminal palette (OSC), current shell
+  ├─ tinted-dircolors         → ~/.dircolors, %USERPROFILE%\.dircolors
+  │                               zsh: tinty() wrapper re-evals LS_COLORS
+  │                               pwsh: prompt reloads on timestamp change
+  ├─ tinted-psreadline        → %USERPROFILE%\.config\tinted-theming\Profile.Tinty.ps1
+  ├─ tinted-windows-terminal  → Windows Terminal settings.json
+  ├─ tinted-delta             → ~/.config/delta/tinty.gitconfig (WSL + Windows)
+  │                               git [include] in .gitconfig
+  ├─ tinted-taskwarrior       → tinted-taskwarrior-taskwarrior-file.theme
+  │                               quantize.py → xterm-256; taskrc include
+  └─ tinted-claude-code       → ~/.claude/themes/tinty.json (WSL + Windows)
+</pre>
+
+<div id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal"><h3 id="Vim in Windows Terminal" class="header"><a href="#Journal%202026-11-07-Consistent%20Color%20Scheme%20for%20Windows,%20WSL%20and%20Applications-Vim%20in%20Windows%20Terminal">Vim in Windows Terminal</a></h3></div>
+<p>
+<span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-vim"></span><span class="tag" id="vim">vim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-neovim"></span><span class="tag" id="neovim">neovim</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-WindowsTerminal"></span><span class="tag" id="WindowsTerminal">WindowsTerminal</span> <span id="Journal 2026-11-07-Consistent Color Scheme for Windows, WSL and Applications-Vim in Windows Terminal-ConPTY"></span><span class="tag" id="ConPTY">ConPTY</span>
+</p>
+
+<p>
+<a href="https://github.com/jfishe/vimfiles">jfishe/vimfiles</a>:
+</p>
+
+<ul>
+<li>
+ConPTY (WSL in Windows Terminal) misparses the semicolon forms of the
+  underline color, <code>ESC[58;2;R;G;Bm</code> and <code>ESC[58;5;Nm</code>, as SGR 2 (faint) or
+  SGR 5 (blink) plus stray codes. Use the colon forms.
+
+<li>
+ConPTY can deliver the cursor-position reply to <code>t_u7</code> (<code>ESC[r;cR</code>) late,
+  and it leaks into the buffer. Clear <code>t_u7</code> when <code>$WT_SESSION</code> is set.
+  Fixing the semicolons seems to resolve <code>t_u7</code> too,
+  so the override may not be needed.
+<pre vim>
+let &amp;t_8u = "\e[58:2::%lu:%lu:%lum"
+let &amp;t_AU = "\e[58:5:%dm"
+" if exists('$WT_SESSION')
+"   let &amp;t_u7 = ''
+" endif
+</pre>
+
+<li>
+<code>wwdc16</code>, <code>gruvbox8</code> and <code>solarized8</code> use <code>cterm=underline</code> for <code>Spell*</code>
+  (undercurl only in the GUI).
+  A <code>ColorScheme</code> <code>autocmd</code> sets <code>cterm=undercurl,bold</code>, keeping any italic,
+  reverse or standout, so terminal Vim draws the colored undercurl.
+
+</ul>
+</div>
+    <p><small>Page created on 2026-11-27</small></p>
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"
+      integrity="sha512-bgHRAiTjGrzHzLyKOnpFvaEpGzJet3z4tZnXGjpsCcqOnAH6VGUx9frc5bcIhKTVLEiCO6vEhNAgx5jtLUYrfA=="
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript">
+      document
+        .querySelectorAll("pre")
+        .forEach((block) => hljs.highlightElement(block));
+    </script>
+  </body>
+</html>
