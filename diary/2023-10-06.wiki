@@ -1,17 +1,21 @@
 = Journal 2023-10-06 =
 
 == Bibliography Setup ==
-:biblatex:bibtool:BibTeX:fzf-bibtex:
+:biblatex:bibtool:BibTeX:fzf-bibtex:pixi:golang:
 
 - [[2023-09-27|Journal 2023-09-27]] uses `pandoc` and `python` to parse
   `BibTeX` files.
 - [[https://github.com/msprev/fzf-bibtex|github msprev / fzf-bibtex]]
 - [[https://stackoverflow.com/a/54416455/22003636|Getting GOPATH error "go: cannot use path@version syntax in GOPATH mode" in Ubuntu 16.04]]
+- [[https://prefix.dev/tools/pixi|prefix dev pixi]] supports current `golang`, e.g.,
+  `curl -fsSL https://pixi.sh/install.sh | bash`
+- Repeat `go install` to update.
 
 {{{bash
-go install github.com/msprev/fzf-bibtex/cmd/bibtex-ls
-go install github.com/msprev/fzf-bibtex/cmd/bibtex-markdown
-go install github.com/msprev/fzf-bibtex/cmd/bibtex-cite
+pixi global install go
+go install github.com/msprev/fzf-bibtex/cmd/bibtex-ls@latest \
+  github.com/msprev/fzf-bibtex/cmd/bibtex-markdown@latest \
+  github.com/msprev/fzf-bibtex/cmd/bibtex-cite@latest
 }}}
 
 - `after/ftplugin/vimwiki.vim`

@@ -472,6 +472,9 @@
 === gitlint ===
 - [[diary/2024-12-01#Journal 2024-12-01#Pre-Commit Lint Git Commit Messages]]
 
+=== golang ===
+- [[diary/2023-10-06#Journal 2023-10-06#Bibliography Setup]]
+
 === gpg ===
 - [[diary/2023-07-02#Journal 2023-07-02]]
 
@@ -725,6 +728,7 @@
 - [[Beans#Dried Beans Recipes#Red Beans and Rice]]
 
 === pixi ===
+- [[diary/2023-10-06#Journal 2023-10-06#Bibliography Setup]]
 - [[diary/2026-04-25#Journal 2026-04-25#Universal-Ctags Configuration for Pixi]]
 - [[diary/2026-04-25#Journal 2026-04-25#`pixi` Data Science Project Template#pixi-cookiecutter]]
 - [[diary/2026-04-25#Journal 2026-04-25#`pixi` Data Science Project Template]]
